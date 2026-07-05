@@ -1,0 +1,1012 @@
+[
+  {
+    "topic": "meta",
+    "source": "meta",
+    "text": "{\"Guardian\": \"player nickname (also 'Omniguardian')\", \"Oracle\": \"premium hero summoning currency\", \"Rebate\": \"summon event with pity/refund system - the ONLY time F2P should pull\", \"Synergy\": \"team-wide passive activated by faction/tag combos\", \"RO / Rift Odyssey\": \"core PvE mode unlocked day 14\", \"Sanctuary of Eve\": \"shared level/gear/refinement system for top 5 heroes\", \"Talents\": \"hero passive tree; only activate synergy at 7*+\", \"SMN II\": \"Advanced Summon II - main non-royal hero pool\", \"Oaths\": \"premium currency; $1 = 100 Oaths\", \"F2P / Whale / Dolphin\": \"spending tiers: free / heavy spender / moderate spender\"}"
+  },
+  {
+    "topic": "home",
+    "source": "section:home",
+    "text": "\u25c6 Unofficial Player Companion Every Guardian's journey, charted in one Codex. Omniheroes throws a lot at you at once \u2014 summons, runes, relics, synergies, seasons. This is a field guide built from the community's own tracking spreadsheet, organized by where you are in the game rather than by spreadsheet tab. Pick your path below. 113 Heroes Rated 49 Relics Rated 18 Synergies Mapped 59 Effects Explained Find Your Path Four ways to play, four ways to read this Codex Day 1 \u2013 Day 22 New Guardian Just started? Here's the exact early roadmap: campaign push, your first selector picks, and the handful of heroes worth building before anything else. Start the roadmap \u2192 Free-to-Play F2P Playbook Never spending a cent? Every free-to-play rule, summon discipline, and \"don't waste your shards on this\" warning, gathered in one place. Open the playbook \u2192 Spending Money Spender's Guide Going to put real m"
+  },
+  {
+    "topic": "home",
+    "source": "section:home",
+    "text": "pending a cent? Every free-to-play rule, summon discipline, and \"don't waste your shards on this\" warning, gathered in one place. Open the playbook \u2192 Spending Money Spender's Guide Going to put real money in? Know exactly which deals return the most value, week by week, before you tap buy. See the deals \u2192 Mid \u2013 Late Game Endgame Veteran Past the beginner heroes and wondering where Oracles go next? The investment order for everything beyond the early game. View priorities \u2192 Reference, Anytime Two more sections live in the sidebar for whenever you need them: the full Hero Tier List (every hero, every game mode), and Runes & Relics for gearing decisions, plus a Synergies & Effects glossary for whenever a skill description leaves you guessing. About this Codex. This is an unofficial, fan-made resource. All ratings and advice originate from the Omniheroes community spreadsheet maintained by A"
+  },
+  {
+    "topic": "home",
+    "source": "section:home",
+    "text": "whenever a skill description leaves you guessing. About this Codex. This is an unofficial, fan-made resource. All ratings and advice originate from the Omniheroes community spreadsheet maintained by Azu (Azuhilies) with help from TungDungiini and the wider Discord, reorganized here into a browsable site. Hero art, names, and game data belong to OmniDream Games. Ratings assume heroes are built to a \"usable\" level (generally 12\u2605 with at least epic exclusive runes) \u2014 treat tiers as a compass, not a law."
+  },
+  {
+    "topic": "beginner",
+    "source": "section:beginner",
+    "text": "Day 1 \u2013 Day 22 New Guardian Roadmap Everything gates behind campaign progress, so the early game has a clear shape: push story, snowball a small core of heroes, and don't spread yourself thin. Rift Odyssey opens on day 14; everything is unlocked by level 50 / day 22. Step 1 Push the campaign first \u27a4 Campaign stages are the gate for almost everything else \u2014 idle rewards, features, and content unlocks all sit behind story progress. Finish the tutorial, reach the city, then keep pushing the main storyline. Don't get distracted by side content until you've hit the walls campaign puts up naturally. Note that events running twice a season (weeks 4\u20135 and 7\u20138) are available from day one of your server, so they're worth planning around even early. Step 2 Set up Bounties (Missions tab) \u27a4 Spend your first 2000 mission points getting Bounty level to 7, then prioritize Diamonds and Legendary shard ta"
+  },
+  {
+    "topic": "beginner",
+    "source": "section:beginner",
+    "text": "er, so they're worth planning around even early. Step 2 Set up Bounties (Missions tab) \u27a4 Spend your first 2000 mission points getting Bounty level to 7, then prioritize Diamonds and Legendary shard tasks. Bounty points accrue passively, so there's no rush \u2014 but save your Epic and Legendary tier tasks until you actually need them for a quest. Bounty levels only count tasks of their own tier or higher, so finishing a lower-tier task early doesn't progress a higher quest. Step 3 Advanced Summons & your first rebates \u27a4 Advanced Summon II is your main source of non-royal heroes. In your first two weeks, do 600 summons and pick Atropos and Catrina from the selector tickets, saving any leftover scrolls for the main rebate that unlocks right after. Once that rebate is live, do 400 summons and grab Atropos and Doris ; repeat until Doris hits 7\u2605, then switch to 300-pull rebates for seasonal hero s"
+  },
+  {
+    "topic": "beginner",
+    "source": "section:beginner",
+    "text": "olls for the main rebate that unlocks right after. Once that rebate is live, do 400 summons and grab Atropos and Doris ; repeat until Doris hits 7\u2605, then switch to 300-pull rebates for seasonal hero shards. Meta E/W/E heroes mostly come from events rather than this pool, so you won't be stuck waiting on them for long. Step 4 Relic Rebate (unlocks day 7) \u27a4 Skip the beginner rebate (Hand of Tyr is outdated) \u2014 just do 1\u20135 summons to clear the Relic Trial in week 2, then save scrolls for the main rebate and summon in batches of 100/200/300. Free-to-play priority order: Magatama \u2192 \u26053 Soulbinding Lance \u2192 \u26053 Forbidden Chest \u2192 \u26053 Whip \u2192 \u26051/\u26052 Cauldron \u2192 \u26052 Underworld Key \u2192 \u26051/\u26053 Umbra's Torch \u2192 \u26053/\u26054 Judgment Blades \u26053 , then keep pushing Soulbinding Lance toward \u26055\u20137 for consistency. Cosmic Gourd is a skip early \u2014 it only matters later with Wukong/Elisha/Dahlia in a bulky Monarch comp. Chrono r"
+  },
+  {
+    "topic": "beginner",
+    "source": "section:beginner",
+    "text": "4 Judgment Blades \u26053 , then keep pushing Soulbinding Lance toward \u26055\u20137 for consistency. Cosmic Gourd is a skip early \u2014 it only matters later with Wukong/Elisha/Dahlia in a bulky Monarch comp. Chrono relics matter a lot for World Arena, so prioritize them through rebate chests if you missed them in selectors. Step 5 Oracle Rebate \u2014 the same rule, every time \u27a4 Always summon in batches of 15, and always on the Deviant or Celestial synergy banner \u2014 never the regular banner. This rule doesn't change as you progress. Spend Oracle currency following the hero priority table below. For Synergy Summons specifically: never buy scrolls with diamonds or real money, save free scrolls for the week 7 Guild Challenge, and aim for Glorian synergy \u2014 Nawi is the best target in that 50/50 pool. Your first 20 synergy summons appear to be scripted; you can buy 20 cheap ones in Treasure Hunt to guarantee a free"
+  },
+  {
+    "topic": "beginner",
+    "source": "section:beginner",
+    "text": "Challenge, and aim for Glorian synergy \u2014 Nawi is the best target in that 50/50 pool. Your first 20 synergy summons appear to be scripted; you can buy 20 cheap ones in Treasure Hunt to guarantee a free Lancelot . Step 6 Early team comp: Valiantors or Mystifiers \u27a4 Omniheroes barely uses true \"roles\" \u2014 it's really just supports and DPS, and speed decides turn order (skins boost speed, and effects like Gaia's passive or Astrid's double-ultimate can flip a fight). The standard early comp is Valiantors: Diana and Jerald as your carries (Jerald in slot 4 so his ability hits all five enemies), backed by two more Valiantors \u2014 usually Atropos + Ashlyn/Themis \u2014 plus one strong PDMG dealer from your summons. This setup carries roughly the first 14 days. If you got lucky on Mystifiers ( Lancelot, Emily, Bastett ) instead, four Mystifiers plus Atropos performs just as well and is easier to pilot. Step"
+  },
+  {
+    "topic": "beginner",
+    "source": "section:beginner",
+    "text": "mons. This setup carries roughly the first 14 days. If you got lucky on Mystifiers ( Lancelot, Emily, Bastett ) instead, four Mystifiers plus Atropos performs just as well and is easier to pilot. Step 7 Talents, Sanctuary of Eve & rune cycling \u27a4 Talents only activate synergy at 7\u2605+, so prioritize heroes who are already there. Don't max talents to 50/50 \u2014 stop at 41/50 each side, it's inefficient beyond that, and only invest heavily once a hero is 11\u2605 or 12\u2605. In Sanctuary of Eve, keep your top 5 heroes evenly leveled (leveling, gear, and refinement are shared) and prioritize weapon upgrades. For rune cycling: equip runes on an 8\u2605 hero during events like Goddess Trials, activate the rune synergy in the archive, then unequip and repeat for your next hero \u2014 this lets a small rune pool unlock synergy for many heroes. Step 8 Game-mode quick hits \u27a4 Celestial Trials \u2014 goal is level 71; a reliabl"
+  },
+  {
+    "topic": "beginner",
+    "source": "section:beginner",
+    "text": "gy in the archive, then unequip and repeat for your next hero \u2014 this lets a small rune pool unlock synergy for many heroes. Step 8 Game-mode quick hits \u27a4 Celestial Trials \u2014 goal is level 71; a reliable team is Dahlia, Atropos, Elisha, Mulan, Gaia (it eases up over time). Dungeon Maniac \u2014 Leviathan at 7\u2605 (9\u2605 works better) plus two counters such as Macaria & Leandra clears this easily. Labyrinth \u2014 your relic ticket source, resets every 2 days; clear the lowest difficulty and climb. Lost City \u2014 needs specific units per stage; strong all-rounders are Wu Zetian (2-2 runes), Elisha, Pandora, Victoria, Hela, Hades, Gaia. Rift Odyssey \u2014 gets easier following the priority guides; expect a full clear by month two. Palace of Penrose \u2014 key source of upgrade materials, push with clear records. Step 9 Newcomer Trials & the Valkyrie Synergy Archive trick \u27a4 Most newcomer trial tasks auto-complete just f"
+  },
+  {
+    "topic": "beginner",
+    "source": "section:beginner",
+    "text": "by month two. Palace of Penrose \u2014 key source of upgrade materials, push with clear records. Step 9 Newcomer Trials & the Valkyrie Synergy Archive trick \u27a4 Most newcomer trial tasks auto-complete just from playing \u2014 only a handful need manual reading. The Relic Trial (unlocks day 7) is F2P-friendly: 7 free summons plus 1 saved scroll guarantees a 2\u2605 Orpheus Lyre relic. For the Synergy Archive, the F2P goal is 200K points. Buy and max the Flashback Watches in the Merchant Guild market (500 diamonds each, up to 3+), then upgrade fodder heroes to 9\u2605 one at a time \u2014 activate their Archive Power for points, then use a watch to roll them back to 5\u2605 and repeat on the next hero. This lets a small pool of fodder generate points indefinitely. Good fodder picks: Bjorn, Jerald, Yasuke (Empire) or Bojji, Diana, Stannard (Woodland) \u2014 skip Eclipse. Step 10 Login & selector picks, day by day \u27a4 Day 7 \u2014 Elm"
+  },
+  {
+    "topic": "beginner",
+    "source": "section:beginner",
+    "text": "of fodder generate points indefinitely. Good fodder picks: Bjorn, Jerald, Yasuke (Empire) or Bojji, Diana, Stannard (Woodland) \u2014 skip Eclipse. Step 10 Login & selector picks, day by day \u27a4 Day 7 \u2014 Elmer , paired with a Goddess ticket copy for a free 7\u2605, great for Rift Odyssey. Day 14 \u2014 Elowyn (or Karnak if you already run Elisha/Bai, Elowyn if your RO season favors Lamia). Day 21 \u2014 Astrid , strongest at 6\u2605, enables the Astrid\u2013Seraphina\u2013Atropos speed combo. Day 28 \u2014 Lamia , great for Rift Odyssey. Day 35 \u2014 Althea , the best pick available, a core Avenger. Day 42 \u2014 Seraphina , works from 6\u2605 on speed alone, pairs with Astrid/Atropos. Beginner's Hero Priority Build these before moving to the Endgame list Min\u2605 is the floor where a hero starts pulling weight; Ideal\u2605 is where to stop before redirecting resources elsewhere. Event Start Tsuki Min 7\u2605 \u2192 Ideal 7\u2605 Source: Oracle Shop Event Card Cheap"
+  },
+  {
+    "topic": "beginner",
+    "source": "section:beginner",
+    "text": "game list Min\u2605 is the floor where a hero starts pulling weight; Ideal\u2605 is where to stop before redirecting resources elsewhere. Event Start Tsuki Min 7\u2605 \u2192 Ideal 7\u2605 Source: Oracle Shop Event Card Cheap & effective early game with filler and easy-to-get Mystifiers [Dullahan, Bastet, Emily..] Best beginner's start if starting with the event selector which has her, purchase the 2nd copy for Oracle's and snowball to infinity. Event Start Jorm Min 7\u2605 \u2192 Ideal 9\u2605 Source: Oracle Shop Event Card If you decide to not go for Tsuki 7 with the Event selector card, you can go for Jorm, Jorm will struggle more in the Palace of Penrose rush, but should give better results in the Celestial Trials rush Requires more thinking, but results in better game start than Jorm (weak in PvP) Elisha Min 6\u2605 \u2192 Ideal 8\u2605 Source: If you did not start during Event DD Selector, start with a 6-star Elisha from the Oracle Sho"
+  },
+  {
+    "topic": "beginner",
+    "source": "section:beginner",
+    "text": "s more thinking, but results in better game start than Jorm (weak in PvP) Elisha Min 6\u2605 \u2192 Ideal 8\u2605 Source: If you did not start during Event DD Selector, start with a 6-star Elisha from the Oracle Shop. A content-clearing machine; effective at 6* If starting with Elisha, she must be first to 7-stars because a 6-stars A. Dorabella doesn't cut it. 6\u2605 \u2013 Provides strong teamwide buffs. 7\u2605 \u2013 Becomes a carry unit (weaker than Pandora). Arc. Dorabella Min 7\u2605 \u2192 Ideal 9\u2605 Source: Oracle Shop Does require 7-stars to be top tier, so only get her once you've either Tsuki 7 + Elisha 6 or Jorm 7 + Elisha 6. Babylon Min \u2192 Ideal Source: See Tier List for full rating High-tier early pick \u2014 build alongside the others on this list. Pandora Min 7\u2605 \u2192 Ideal 9\u2605 Source: Oracle Shop Event Card Has insane scaling even at low star level (7\u2605), and becomes significantly stronger at 8/9/10\u2605, especially with exclusive"
+  },
+  {
+    "topic": "beginner",
+    "source": "section:beginner",
+    "text": "others on this list. Pandora Min 7\u2605 \u2192 Ideal 9\u2605 Source: Oracle Shop Event Card Has insane scaling even at low star level (7\u2605), and becomes significantly stronger at 8/9/10\u2605, especially with exclusive runes. Best Single-Target DPS. Leviathan Min 7\u2605 \u2192 Ideal 9\u2605 Source: Oracle Shop Event Card High reflect rate lets her cheese a good amount of PVE. Also serves as a decent Tsuki counter \u2014 somewhat unreliable at 7\u2605, but still effective. S. Aiush Min 7\u2605 \u2192 Ideal 9\u2605 Source: Oracle Shop Pretty good unit due to extra combo attack to all allies (work on Pledge too) and requirement in RO. Behemoth Min 7\u2605 \u2192 Ideal 9\u2605 Source: Oracle Shop Strong in PVP, decent in PVE once she dies to provide the buffs, slightly cheaper than WuZ early on but WuZ with 2-2 runes replace her eventually. Not really used much in PvE so when spending on her be aware it's purely PvP. Selector Heroes - Don't waste Oracle's On Them"
+  },
+  {
+    "topic": "beginner",
+    "source": "section:beginner",
+    "text": "ly cheaper than WuZ early on but WuZ with 2-2 runes replace her eventually. Not really used much in PvE so when spending on her be aware it's purely PvP. Selector Heroes - Don't waste Oracle's On Them Ophelia Min 6\u2605 \u2192 Ideal 7\u2605 Source: Get her from the Abyss 100 Card first! Pairs well with any HP% inc. hero, with incredible value due to HP-to-ATK conversions. Sanctuary is a nice bonus but not essential. A must-have for any kind of PVE. A high value hero in PVE even till late-game, usable in PVP. Gaia Min 6\u2605 \u2192 Ideal 7\u2605 Source: Guild Shop Works amazingly due to Damage Reduction and Ignore Damage Reduction. 7* Is required only for PVP. 6\u2605 \u2013 Provides strong teamwide buffs. 7\u2605 \u2013 Provides a speed advantage, which is big but only in PVP (ignore PVP until you can clear RO). Wu Zetian Min 6\u2605 \u2192 Ideal 7\u2605 Source: Merit Shop Similar to Aphrodite, but usable from 6* in most PVE. However, she greatly be"
+  },
+  {
+    "topic": "beginner",
+    "source": "section:beginner",
+    "text": "dvantage, which is big but only in PVP (ignore PVP until you can clear RO). Wu Zetian Min 6\u2605 \u2192 Ideal 7\u2605 Source: Merit Shop Similar to Aphrodite, but usable from 6* in most PVE. However, she greatly benefits from exclusive runes for improved survivability. Usable at 6 in both PVE and PVP, but excels with 2 Epic 2 Legendary Exclusive Runes. Aphrodite Min 7\u2605 \u2192 Ideal 8\u2605 Source: Merit Shop (after Wu Zetian) At 7*, she unlocks her Phantom Illusion effect, making her viable in both PVP and PVE. Ideally, she benefits most from reaching 8* for Monarch synergy. You can pair her with any team anywhere. The PVP Queen, requires 7* and slots in ANY team. Get her to 8* for Monarch Synergy as well! Hades Min 7\u2605 \u2192 Ideal 8\u2605 Source: Guild Shop (after Gaia 6) At 7*, he unlocks his Devour effect, making him viable in both PVP and PVE. Ideally, he benefits from having legendary (or 2-2) runes for prolonged fi"
+  },
+  {
+    "topic": "beginner",
+    "source": "section:beginner",
+    "text": "n 7\u2605 \u2192 Ideal 8\u2605 Source: Guild Shop (after Gaia 6) At 7*, he unlocks his Devour effect, making him viable in both PVP and PVE. Ideally, he benefits from having legendary (or 2-2) runes for prolonged fights. Requires 7* to be usable in PVE and legendary runes for PVP. Dahlia Min 6\u2605 \u2192 Ideal 7\u2605 Source: Get her from the Hell 100 or any other selector cards Slowly losing out on her value but still can be found in the clear records 6\u2605 \u2013 Sufficient if relying on RNG. 7\u2605 \u2013 Guarantees 100% copy buffs. 8\u2605 \u2013 Purely for PvP Phantoms Mulan Min 7\u2605 \u2192 Ideal 8\u2605 Source: Yggdrasil Shop + Hell 100 Selector (if needed) Strong but out-dated (there's better options) No longer needed due to Power Creep & Burn not mattering much in PvE Astrid Min 6\u2605 \u2192 Ideal 8\u2605 Source: Login Selector Abyss Shop RO Card Her unique skill (double ultimate for the hero casting second) remains useful everywhere, most commonly paired wi"
+  },
+  {
+    "topic": "beginner",
+    "source": "section:beginner",
+    "text": "ttering much in PvE Astrid Min 6\u2605 \u2192 Ideal 8\u2605 Source: Login Selector Abyss Shop RO Card Her unique skill (double ultimate for the hero casting second) remains useful everywhere, most commonly paired with Atropos or Cleopatra for higher ATK boosts. In Niche category because she's no longer worth spending Oracles on. Elmer Min 7\u2605 \u2192 Ideal 8\u2605 Source: Get him from the Day 7 Selector Card to 6* and with the Goddess Trials card to 7* Staple in RO for surivaval once paired with the Undying Shield Artifact. Easy to get to 7* for basically, free. Elowyn Min 6\u2605 \u2192 Ideal 8\u2605 Source: Day 14 Selector Card Niche being RO due to multiple actions. Mainly a Lamia bot in PVE although she's great due to Awaken buff. Lamia Min 7\u2605 \u2192 Ideal 8\u2605 Source: Day 28 Selector Ygg Shop Niche being RO due to multiple actions. Sometimes niche in RO."
+  },
+  {
+    "topic": "beginner",
+    "source": "section:beginner",
+    "text": "f. Lamia Min 7\u2605 \u2192 Ideal 8\u2605 Source: Day 28 Selector Ygg Shop Niche being RO due to multiple actions. Sometimes niche in RO."
+  },
+  {
+    "topic": "f2p",
+    "source": "section:f2p",
+    "text": "Free-to-Play F2P Playbook Omniheroes is built to be genuinely playable without spending \u2014 but only if you follow its currency rules closely. Most \"F2P got scammed\" stories trace back to one of the mistakes below. \u25c6 The one rule that matters most Never spend Diamonds or real money on a summon banner outside of a rebate event. Every rebate (Oracle, Synergy, Advanced, Relic) has a pity system that carries currency value far better than ad-hoc pulls. If you only remember one thing from this page, it's this. \u25c6 Oracle Rebate, every single time Always summon in batches of 15, and always on the Divine/Demon (Deviant or Celestial) synergy banner \u2014 it's rarer and stronger than the regular banner. Spend the currency by the Hero Priority List, not by impulse. \u25c6 Mystic Forge: mostly skip it As F2P, skip Mystic Forge by default \u2014 a 1\u2605 relic from this event rarely beats older 100-energy relics, and wit"
+  },
+  {
+    "topic": "f2p",
+    "source": "section:f2p",
+    "text": "d the currency by the Hero Priority List, not by impulse. \u25c6 Mystic Forge: mostly skip it As F2P, skip Mystic Forge by default \u2014 a 1\u2605 relic from this event rarely beats older 100-energy relics, and with Forbidden Chests now in the Invoker (Relic) event, you save roughly 24,500 diamonds a season by passing. Only chase it if the community widely agrees a new relic is genuinely game-changing even at 1\u2605. \u25c6 Fortune Tower: wait for day 6 Take it slow and claim all your free Silver Keys by day 6 before spending anything. For selectable rewards, prioritize Synergy Summons (Nawi, Halysa, Lee, Doris, Mavis, Lancelot copies) or 20 Legendary Shards/Terra Crystals. Silver keys don't carry to the next Fortune Tower, but gold keys do (and hold 1:1 value) \u2014 don't let silver keys go to waste. \u25c6 Treasure Hunt: always claim the free rewards This event is one of the most F2P-friendly in the game \u2014 everything"
+  },
+  {
+    "topic": "f2p",
+    "source": "section:f2p",
+    "text": "une Tower, but gold keys do (and hold 1:1 value) \u2014 don't let silver keys go to waste. \u25c6 Treasure Hunt: always claim the free rewards This event is one of the most F2P-friendly in the game \u2014 everything is earned by playing. Always prioritize Seasonal Hero Shards first, since buying shards here is cheaper than via Oracle currency. Claim all free rewards (5 Oracle, 30 Advanced, 30 Relic summons) regardless of order. \u25c6 Advanced & Synergy Rebates Push to 600 summons for Lancelot to 6\u2605 and Halysa to 8\u2605 , then switch to 300-summon rounds for seasonal hero shards \u2014 two rounds per season guarantees a free seasonal hero. For Synergy Rebate, summon on Glorians (Nawi/Lee/Twins) and stock 110 scrolls before pulling, since the event returns 10 scrolls per round. \u25c6 Oath Recall, the F2P version Skip the summon itself, but do buy the 10 Oath Scrolls for 15,000 diamonds (1,500 each) \u2014 that's the efficient"
+  },
+  {
+    "topic": "f2p",
+    "source": "section:f2p",
+    "text": "ore pulling, since the event returns 10 scrolls per round. \u25c6 Oath Recall, the F2P version Skip the summon itself, but do buy the 10 Oath Scrolls for 15,000 diamonds (1,500 each) \u2014 that's the efficient play. Save scrolls and 60,000 diamonds to hit the 100-summon rebate milestone using free summons first, since using free pulls last raises your overall cost. \u25c6 Diamond spending, ranked Worth it: Oracle Decree (5) when it completes a 15-pull batch, the 60% Oracle Decree Mystery Shop deal (720 diamonds \u2014 ~43,200 total for two DD heroes), Idle Speed-ups until level 50, and Labyrinth's 70% Relic Tickets. Skip impulse-buying anything outside rebate windows. Free-to-Play Relic Priority Rebate-accessible, no money required This is the order to chase relics that are obtainable purely through F2P rebate chests \u2014 don't split shards across multiple relics at once. Sarcophagus \u26052 / \u26053 for PvP Best boos"
+  },
+  {
+    "topic": "f2p",
+    "source": "section:f2p",
+    "text": "ble, no money required This is the order to chase relics that are obtainable purely through F2P rebate chests \u2014 don't split shards across multiple relics at once. Sarcophagus \u26052 / \u26053 for PvP Best booster for ult casters (Pandora, Arc. Dora, Eudora..) Free Kusanagi \u26052 / \u26056 / \u26058 Free Magatama \u26053 / \u26055 / \u26056 / \u26057 / \u26058 First priority for F2P players. Free Soulbinding Lance \u26053 (then \u26055\u20137) Upgrade gradually over time, arguably same value as Magatama in the early game due to RO action related boss-types. Free Cosmic Mirror \u26052 + Good both PvE and PvP. $ Paid Cauldron \u26052 Early-mid priority for sustain. Free Forbidden Chest \u26053 Excellent PvP relic and PvE relic for 2nd team, multicast allows double Holy Shields from the Swords. Available in the lesser tier relic choices. Free Ocean's Maw \u26052 + A needed relic for the relic crusades, okay-ish in PvP. Free Divine Scepter \u26052 up to \u26057 One of the best CC &"
+  },
+  {
+    "topic": "f2p",
+    "source": "section:f2p",
+    "text": "Shields from the Swords. Available in the lesser tier relic choices. Free Ocean's Maw \u26052 + A needed relic for the relic crusades, okay-ish in PvP. Free Divine Scepter \u26052 up to \u26057 One of the best CC & Debuff removals in the game at just 2-stars. More for PvP. $ Paid Python's Mirror \u26055 + A good relic for survival, can be played as Chrono as well. Free Vanquisher \u26058 PvP niche pick for counter-pick lobby. Free Judgment Blades \u26053 / \u26059 Balanced damage utility relic, needed for the relic crusades. Free Whip \u26051 / \u26052 Early pickup for utility. Free Umbra\u2019s Torch \u26053 / \u26054 / \u26058 Good PvP relic against no Phoenix & in non-seasonal content. Free Underworld Key \u26053 / \u26059 Pure PvP relic, really only shines at 9-stars. Free Dragonblood Roar \u26052 PvP niche pick, synergy filler Free Frostclaw \u26053 Good relic, recommended up to \u26054. Mostly serves as a synergy bot. Free Ra\u2019s Barque \u26053 Lower investment priority but us"
+  },
+  {
+    "topic": "f2p",
+    "source": "section:f2p",
+    "text": "-stars. Free Dragonblood Roar \u26052 PvP niche pick, synergy filler Free Frostclaw \u26053 Good relic, recommended up to \u26054. Mostly serves as a synergy bot. Free Ra\u2019s Barque \u26053 Lower investment priority but useful to \u26053, decent HP boost to the team, but skippable Free Sacred Beasts (pets): Cerberus and Sin at 6\u2605 meaningfully improve your odds in Rift Odyssey's Extreme-100 stage and are worth diamonds even as F2P. Skip Clash Domain, Dragon War, and Primeval Realm/Tomb pets \u2014 they're niche, mode-specific, and at risk of being power-crept. Common F2P mistakes to avoid: summoning outside a rebate event, splitting shards between two relics you can't fully build either of, buying skins for rarely-used heroes, and chasing a single 3\u2605 artifact instead of spreading Primeval Realm clears across more bosses for a higher Seasonal Artifact Level."
+  },
+  {
+    "topic": "f2p",
+    "source": "section:f2p",
+    "text": "es, and chasing a single 3\u2605 artifact instead of spreading Primeval Realm clears across more bosses for a higher Seasonal Artifact Level."
+  },
+  {
+    "topic": "tierlist",
+    "source": "section:tierlist",
+    "text": "Reference Hero Tier List All 113 ranked heroes across 14 PvE and PvP categories, sorted by overall rating. Click any row to expand the full breakdown, rune suggestion, and notes. Ratings assume a usable build (~12\u2605, epic-exclusive runes minimum). All SS S A B C/D # Hero Overall PvP (WA+Foggy) Rift Odyssey Speed"
+  },
+  {
+    "topic": "endgame",
+    "source": "section:endgame",
+    "text": "Mid \u2013 Late Game Endgame & Investment Priority Once the Beginner's Priority List is done, Oracle currency should follow this order. Heroes are grouped by how essential they are across both PvP and PvE \u2014 \"Top Priority\" heroes slot into nearly every team, while \"Low\" priority heroes are fine to leave at their beginner star level indefinitely. The bigger picture (Midgame \u2192 Endgame framework): get every hero to at least 8\u2605 before moving on \u2014 exceptions exist (Pandora, Lilith, Leviathan can skip ahead). Heroes split into three bands: Core Priority (PvP & PvE staples \u2014 stop at 9\u2605), Weaker but worth having (a comfortable middle ground at 10\u2605), and Niche / World Arena fillers (only worth pushing to 12\u2605 once everything above is handled). Ranking within each band runs highest-to-lowest priority. Top Priority 7 heroes Lucifer 9 -> Move to other Fate Fate Summon Event Helps in everything; PVP + PVE,"
+  },
+  {
+    "topic": "endgame",
+    "source": "section:endgame",
+    "text": "2\u2605 once everything above is handled). Ranking within each band runs highest-to-lowest priority. Top Priority 7 heroes Lucifer 9 -> Move to other Fate Fate Summon Event Helps in everything; PVP + PVE, can be slot into any team and makes it significantly better Hela 9 -> Move to other Fate Fate Summon Event Helps in everything; PVP + PVE, can be slot into any team and makes it significantly better Victoria 8 -> Move back to Lucifer Fate Summon Event Helps in everything; PVP + PVE, can be slot into any team and makes it significantly better Babylon 12 > 10 > 9 Oracle Shop Must have for both PVP & PVE [RO] - Bunch of actions and DMG boost Arcane Dorabella 10 > 9 Oracle Shop Top tier both PVP & PVE - A must have hero for everything 10-stars only for PVP, for everything else 9-stars is enough Asmodeus 12 > 10 > 9 > 8 Oath Recall A better Gaia starting at 8-stars, and a far better Gaia at 10-st"
+  },
+  {
+    "topic": "endgame",
+    "source": "section:endgame",
+    "text": "VE - A must have hero for everything 10-stars only for PVP, for everything else 9-stars is enough Asmodeus 12 > 10 > 9 > 8 Oath Recall A better Gaia starting at 8-stars, and a far better Gaia at 10-stars and above, especially with exclusive runes. Primordial Arkdina 12 > 10 > 9 > 8 Oracle Shop Top PVP hero - a must have for both WA & Foggy competition, key part of many teams for survival High 7 heroes Venus 9 > 8 Oracle Shop Makes Ethereals deadly in PVP - close to unbeatable, her Oath Force isn't all that \"justified\" as it is for the others Eve 9 > 8 Oracle Shop The strongest Mystifier hero in the game right now, if you want your Mystifiers to have any odds of winning, you'll want her. Ascended Bastett 12 > 10 > 9 > 8 Oracle Shop After the recent hotfix on her Oath force, she's quite OP in Mystifiers. Hera 12 > 10 > 9 > 8 Oracle Shop Top PVP hero - a must have for both WA & Foggy compet"
+  },
+  {
+    "topic": "endgame",
+    "source": "section:endgame",
+    "text": "nded Bastett 12 > 10 > 9 > 8 Oracle Shop After the recent hotfix on her Oath force, she's quite OP in Mystifiers. Hera 12 > 10 > 9 > 8 Oracle Shop Top PVP hero - a must have for both WA & Foggy competition, key part in Avenger - Phantoms and only really usable there. Tiamat 12 > 10 > 9 > 8 Selectors Oracle Shop Often mandatory hero for the RO boss stages, other than that she's a key part of Mystifier's team in the PVP Sourceborn Marina 12 > 10 > 9 > 8 Oracle Shop Unique Oath Force; countering PI reliably and bringing +2 Glorians is insane value - only for PVP players. She doesn't bring a lot of value, if any, in PVE. Susanoo 12 > 10 > 9 Oracle Shop After the bug-fix on Oath force, she's the 2nd best Doom hero Middle - High 4 heroes Loki 9.0 Oracle Shop A perfect balance between PVP and PVE; filler hero that slots majority of the teams. Behemoth 12 > 10 > 8 Selectors Oracle Shop Strong Oa"
+  },
+  {
+    "topic": "endgame",
+    "source": "section:endgame",
+    "text": "2nd best Doom hero Middle - High 4 heroes Loki 9.0 Oracle Shop A perfect balance between PVP and PVE; filler hero that slots majority of the teams. Behemoth 12 > 10 > 8 Selectors Oracle Shop Strong Oath Force - Strong hero. Sovereign Aiushtha 9.0 Oracle Shop Oath Force is barely felt in her case after the loss of seasonal stats, only worth getting up to 9-stars for the +2 Dooms. Everhunt Diana 12 > 10 > 8 Oracle Shop Solid in PVP and high-end PVE [Palace/LC/RO] - other than that, she's easily replaced by Ophelia in PVE, so this hero is mostly for low-spenders, for F2P's only ok to invest if already own her at 6-stars. Middle 10 heroes Jormungand 12 > 10 Selectors Oracle Shop Oath Force is okay-ish hence why the 'Middle' tier - only worth taking if you're done with the majority of the heroes at above Leviathan 9.0 Selectors Oracle Shop Terrible Oath force; peaks at 9-stars due to her refl"
+  },
+  {
+    "topic": "endgame",
+    "source": "section:endgame",
+    "text": "ay-ish hence why the 'Middle' tier - only worth taking if you're done with the majority of the heroes at above Leviathan 9.0 Selectors Oracle Shop Terrible Oath force; peaks at 9-stars due to her reflect skill, should stay at that until she's more viable in shops & selectors. Amaterasu 10 > 9 > 8 Selectors Oracle Shop Worth investing if Venus is acquired, but not a \"must-own\" Isis 12 > 10 > 8 Selectors Oracle Shop Strong Oath force, strong hero - but a bit old, hard to justify spending Oracles on her when there's better heroes in the shop to work towards. Izanami 12 > 10 > 9 > 8 Oath Recall Is just a slighly \"worse\" Elisha. Ying Zheng 12 > 10 > 8 4th Oath Recall Only worth investing once you enter the PVP competitive zone, completely useless in PVE and only serves as an Avenger filler hero that is often crucial for the battle win/loss Odin 10.0 Selectors Oracle Shop Only worth getting up"
+  },
+  {
+    "topic": "endgame",
+    "source": "section:endgame",
+    "text": "enter the PVP competitive zone, completely useless in PVE and only serves as an Avenger filler hero that is often crucial for the battle win/loss Odin 10.0 Selectors Oracle Shop Only worth getting up to 10-stars for PVP; otherwise keep her at 9-stars. Tsukuyomi 12 > 10 > 9 > 7 Selectors Oracle Shop Good Oath Force but the difference between 7 to 12-stars is really small, not justified the investment until she becomes \"easier\" to get. Death Knight 9.0 Oracle Shop Only really good with E. Diana & Pandora in PVP/PVE, not really a mandatory hero for anything, skippable, but good to have \"just in case\" at 9-stars for the future. Eudora 8.0 4th Oath Recall Outdated & replaced by Arc. Dorabella; still a good hero for 2nd Ethereals, unfortunately requires Legendary Exclusive Runes to be viable & skin for PVP. Low 9 heroes Pandora 9.0 Selectors Oracle Shop Her Oath force doesn't justify the inve"
+  },
+  {
+    "topic": "endgame",
+    "source": "section:endgame",
+    "text": "till a good hero for 2nd Ethereals, unfortunately requires Legendary Exclusive Runes to be viable & skin for PVP. Low 9 heroes Pandora 9.0 Selectors Oracle Shop Her Oath force doesn't justify the investment; long-term, you'll get her up to 12-stars with the free selectors from RO/events Elisha 8.0 Selectors Oracle Shop Oath Force is bad - but okay now due to Venus, only justifiable going above 8-stars to 10-stars in a case with Venus. Gaia 8.0 Selectors Oracle Shop Work on her with RO selectors and/or Guild shop, 12-star's is ok. Cleopatra 9 > 8 4th Oath Recall Outdated, only used in PVP as a filler and Tombs or PVE for more than 4-team content. Bahamut 9.0 Selectors Oracle Shop Solid in Protectors for providing CC + 3 Glorians [if EX'd] but not a good Oath Force Lilith 9.0 Selectors Oracle Shop Only used in the Ethereals as a filler - not mandatory, hard to fit in other teams, also has"
+  },
+  {
+    "topic": "endgame",
+    "source": "section:endgame",
+    "text": "tectors for providing CC + 3 Glorians [if EX'd] but not a good Oath Force Lilith 9.0 Selectors Oracle Shop Only used in the Ethereals as a filler - not mandatory, hard to fit in other teams, also has terrible Oath Force Hecate 10.0 Selectors Oracle Shop Hard to fit in any Avengers due to poor rune synergy, good hero done wrong, not worth summoning on RA 9.0 Selectors Oracle Shop It's only usability is RO but even then is not a must, skip - on top of that her Oath Force is bad Fenrir 12 > 10 > 8 Selectors Oracle Shop Only usable on whale accounts and even then there's better options, skip unless you wanna be funny"
+  },
+  {
+    "topic": "spender",
+    "source": "section:spender",
+    "text": "Spending Money Spender's Guide Spending is entirely optional in Omniheroes \u2014 the game is built to stay fun F2P. If you do choose to spend, here's how to get the most out of every dollar. Currency 101. This guide prices everything in Oath Crystals ($1 = 100 Oaths). Buy them through the official website rather than your app store \u2014 it avoids the platform tax and lets you pick the cheapest regional conversion rate (China/Indonesia rates can save up to $20 on a $100 purchase). After purchase, claim Oaths from in-game mail and exchange for the equivalent pack at no extra cost. If you're comfortable with it, AliPay unlocks the China rate; otherwise pick the closest supported region \u2014 you still get the 10% website bonus either way. Priority Spending List Best value \u2192 most optional High-value, up to $15 Daily Login (199 Oaths) \u2014 consistent, prioritize Oath Scrolls over Mythic Stones. Mini Card /"
+  },
+  {
+    "topic": "spender",
+    "source": "section:spender",
+    "text": "the 10% website bonus either way. Priority Spending List Best value \u2192 most optional High-value, up to $15 Daily Login (199 Oaths) \u2014 consistent, prioritize Oath Scrolls over Mythic Stones. Mini Card / Monthly Blessed (499 Oaths) \u2014 best ongoing value for budget spenders, once a month. Rune Decree (1499 Oaths) \u2014 choose between 600 epic runes or 120 legendary runes; unlocks fairly early. Relic Summon Decree (1499 Oaths) \u2014 100 relic shards, once a month, skippable by mid-game. Mid-tier, $20\u2013$30 Weekly Decree (1499 Oaths) \u2014 worth it nearly every week for legendary runes. Mission Fund (2199 Oaths) \u2014 best diamond value, capped at 3 purchases. Palace Fund (1999 Oaths) \u2014 great for SMN II tickets, but only if you're spending $800+/month and rushing content. Diamond Decree (2499 Oaths) \u2014 solid diamond value, available monthly. Higher-cost / optional, $30+ Seasonal Eternal Decree (4999 Oaths) \u2014 buil"
+  },
+  {
+    "topic": "spender",
+    "source": "section:spender",
+    "text": "only if you're spending $800+/month and rushing content. Diamond Decree (2499 Oaths) \u2014 solid diamond value, available monthly. Higher-cost / optional, $30+ Seasonal Eternal Decree (4999 Oaths) \u2014 built for whales and heavy spenders. Oracle Decree (4999 Oaths) \u2014 expensive but genuinely strong early\u2013mid game. Skin Decree (2499 Oaths) \u2014 resources + cosmetics, only if skins matter to you. Situational Fortune Tower (~1999 Oaths) \u2014 worth it near floor 3 for relics. Mystic Forge \"Hot Deals\" (~1499 Oaths) \u2014 only for genuinely excellent relics. Watch for limited event packs (Halloween, Lunar New Year) bundling Oath/Fate/Mystic Forge summons \u2014 these often beat standalone prices. Ordered priority overall: Mission Fund \u2192 Mini Card \u2192 Rune Decree \u2192 Weekly Decree \u2192 Seasonal Decree \u2192 Relic Decree (weaker once Soulbinding Lance hits 5\u2605) \u2192 Level Decree I/II \u2192 Diamond Decree \u2192 2 Oath Scrolls (pairs well wi"
+  },
+  {
+    "topic": "spender",
+    "source": "section:spender",
+    "text": "ll: Mission Fund \u2192 Mini Card \u2192 Rune Decree \u2192 Weekly Decree \u2192 Seasonal Decree \u2192 Relic Decree (weaker once Soulbinding Lance hits 5\u2605) \u2192 Level Decree I/II \u2192 Diamond Decree \u2192 2 Oath Scrolls (pairs well with Wish Wheel completion) \u2192 Oracle/Skin Decree (optional extras). Weekly Spending Plan An 8-week rotation, day by day Week 1 Week 2 Week 3 Week 4 Week 5 Week 6 Week 7 Week 8 Best-deal currency reference: Oath Value \u00b7 Weekly total: $26 core / $134 with optional Day Best Deal Cost Optional Add-on Day 1 Oath Scrolls (pop-up offer) $2 Advancing Quest 5 ($5) Day 2 Weekly Decree $3 Advancing Quest 8 ($10) Day 3 Oath Scrolls (pop-up offer) $2 Advancing Quest 12 ($15) Day 4 Weekly Decree 2 $10 Advancing Quest 15 ($20) Day 5 Oath Scrolls (pop-up offer) $2 Immortal Pack x10 ($15) Day 6 25 Relic Shards [S] $5 Immortal Pack x15 ($25) Day 7 Oath Scrolls $2 Valk Gifts reward offers x15 ($18) Best-deal cur"
+  },
+  {
+    "topic": "spender",
+    "source": "section:spender",
+    "text": "Quest 15 ($20) Day 5 Oath Scrolls (pop-up offer) $2 Immortal Pack x10 ($15) Day 6 25 Relic Shards [S] $5 Immortal Pack x15 ($25) Day 7 Oath Scrolls $2 Valk Gifts reward offers x15 ($18) Best-deal currency reference: Mystic Forge Value \u00b7 Weekly total: $43 core / $91 with optional Day Best Deal Cost Optional Add-on Day 1 Weekly Decree 1 $3 Mystic Forge x6 ($3) Day 2 Weekly Decree 2 $10 Mystic Forge x8 ($5) Day 3 Treasure Hunt Keys $10 Mystic Forge x14 ($10) Day 4 Treasure Hunt Keys $5 Valk Gift Promo Pack ($20) Day 5 Treasure Hunt Keys $5 Optional \u2014 missing skin/Oaths Day 6 Treasure Hunt Keys $5 Valk Gift Promo Pack x8 ($10) Day 7 Treasure Hunt Keys $5 Best-deal currency reference: Oath Value \u00b7 Weekly total: $24 core / $132 with optional Day Best Deal Cost Optional Add-on Day 1 Oath Scrolls (pop-up offer) $2 Advancing Quest 5 ($5) Day 2 Weekly Decree 1 $3 Advancing Quest 8 ($10) Day 3 Oat"
+  },
+  {
+    "topic": "spender",
+    "source": "section:spender",
+    "text": "\u00b7 Weekly total: $24 core / $132 with optional Day Best Deal Cost Optional Add-on Day 1 Oath Scrolls (pop-up offer) $2 Advancing Quest 5 ($5) Day 2 Weekly Decree 1 $3 Advancing Quest 8 ($10) Day 3 Oath Scrolls (pop-up offer) $2 Advancing Quest 12 ($15) Day 4 Weekly Decree 2 $10 Advancing Quest 15 ($20) Day 5 Oath Scrolls (pop-up offer) $2 Immortal Pack x10 ($15) Day 6 Oath Scrolls $5 Immortal Pack x15 ($25) Day 7 \u2014 Valk Gifts x15 ($18) Best-deal currency reference: Pet Scroll Value \u00b7 Weekly total: $41 core / $109 with optional Day Best Deal Cost Optional Add-on Day 1 Weekly Decree 1 $3 Pet Scrolls x9 ($10) Day 2 Weekly Decree 2 $10 Pet Scrolls x24 ($20) Day 3 Pet Scrolls x8 $3 Pet Scrolls x24 ($20) Day 4 Pet Scrolls x11 $5 Day 5 Pet Scrolls x16 $10 Day 6 Pet Scrolls x16 $10 Valk Gifts x22 ($18) Day 7 \u2014 Best-deal currency reference: Oath Value \u00b7 Weekly total: $34 core / $117 with optional"
+  },
+  {
+    "topic": "spender",
+    "source": "section:spender",
+    "text": "4 ($20) Day 4 Pet Scrolls x11 $5 Day 5 Pet Scrolls x16 $10 Day 6 Pet Scrolls x16 $10 Valk Gifts x22 ($18) Day 7 \u2014 Best-deal currency reference: Oath Value \u00b7 Weekly total: $34 core / $117 with optional Day Best Deal Cost Optional Add-on Day 1 Oath Scrolls (pop-up offer) $2 Advancing Quest 5 ($5) Day 2 Weekly Decree $3 Advancing Quest 8 ($10) Day 3 Oath Scrolls (pop-up offer) $2 Advancing Quest 12 ($15) Day 4 Weekly Decree 2 $10 Valk Gifts x15 ($18) Day 5 Oath Scrolls (pop-up offer) $2 5000 Diamonds + 300 Terra Day 6 25 Relic Shards [S] $5 50 Relic Shards [S] ($10) Day 7 30 Relic Shards [S] $10 45 Phoenix Shards ($20) Best-deal currency reference: Fate Forge Value \u00b7 Weekly total: $23 core / $94 with optional Day Best Deal Cost Optional Add-on Day 1 Weekly Decree 1 $3 Fate Forge x2 ($1) Day 2 Weekly Decree 2 $10 Fate Forge x8 ($5) Day 3 Treasure Hunt Keys $2 Fate Forge x13 ($10) Day 4 Treas"
+  },
+  {
+    "topic": "spender",
+    "source": "section:spender",
+    "text": "4 with optional Day Best Deal Cost Optional Add-on Day 1 Weekly Decree 1 $3 Fate Forge x2 ($1) Day 2 Weekly Decree 2 $10 Fate Forge x8 ($5) Day 3 Treasure Hunt Keys $2 Fate Forge x13 ($10) Day 4 Treasure Hunt Keys $2 Fate Forge x16 ($15) Day 5 Treasure Hunt Keys $2 Fate Forge x40 ($40) Day 6 Treasure Hunt Keys $2 Optional \u2014 missing skin/Oath Summons Day 7 Treasure Hunt Keys $2 Best-deal currency reference: Oath Value \u00b7 Weekly total: $24 core / $82 with optional Day Best Deal Cost Optional Add-on Day 1 Oath Scrolls (pop-up offer) $2 Day 2 Weekly Decree 1 $3 Immortal Pack x10 ($15) Day 3 Oath Scrolls (pop-up offer) $2 Immortal Pack x15 ($25) Day 4 Weekly Decree 2 $10 Valk Gifts x15 ($18) Day 5 Oath Scrolls (pop-up offer) $2 Day 6 Oath Scrolls $5 Day 7 \u2014 Best-deal currency reference: Pet Scroll Value \u00b7 Weekly total: $41 core / $109 with optional Day Best Deal Cost Optional Add-on Day 1 Week"
+  },
+  {
+    "topic": "spender",
+    "source": "section:spender",
+    "text": "Oath Scrolls (pop-up offer) $2 Day 6 Oath Scrolls $5 Day 7 \u2014 Best-deal currency reference: Pet Scroll Value \u00b7 Weekly total: $41 core / $109 with optional Day Best Deal Cost Optional Add-on Day 1 Weekly Decree 1 $3 Pet Scrolls x9 ($10) Day 2 Weekly Decree 2 $10 Pet Scrolls x24 ($20) Day 3 Pet Scrolls x8 $3 Pet Scrolls x24 ($20) Day 4 Pet Scrolls x11 $5 Day 5 Pet Scrolls x16 $10 Day 6 Pet Scrolls x16 $10 Valk Gifts x22 ($18) Day 7 \u2014 Where Diamonds Go: Shop Priorities Arena Shop Gear only \u2014 it's a long grind. Grab 1 Oracle Decree weekly, dump the rest into gear: Weapon > Boots > Armor > Helmet (ATK matters more than DEF for PvE). Selling \"+\" weapons returns full value, so don't worry about skipping them. Guild Shop Max Seasonal Shards every season (it's free value). Spend extra blue currency on Audrey to 8\u2605 , then Narissa to 12\u2605 , then Atropos & Merlin to 8\u2605 , continuing both to 12\u2605 afterw"
+  },
+  {
+    "topic": "spender",
+    "source": "section:spender",
+    "text": "pping them. Guild Shop Max Seasonal Shards every season (it's free value). Spend extra blue currency on Audrey to 8\u2605 , then Narissa to 12\u2605 , then Atropos & Merlin to 8\u2605 , continuing both to 12\u2605 afterward. Relic Shop Blades of Chaos is the top priority epic relic. The reliable survival combo is Healing Vase \u2192 Kamier's Lantern \u2192 Blades of Chaos for a round-1 Holy Shield. Yggdrasil Shop Prioritize Oracle Decree, Golden Ore, Refinement Ore. Hero-wise: Lamia to 7\u2605 (RO), Elowyn to 7\u2605 , Talos to 8\u2605 , Janna to 8\u2605 ; non-DD order is Emily > Dorabella > Persephone > Athena to 12\u2605. Abyss Shop Early game: Oracles > Invokers > Summons. Hero priority: Astrid to 8\u2605 , Althea to 8\u2605 , Dullahan & Talanis to 8\u2605 . Rank & Skin Shop / Beyond Shop Get Ophelia to 6\u2605 if you don't own her, then Legendary Relic Shards into Soulbinding Lance. Awaken Order Chests beat everything else in the shop. Be selective with ski"
+  },
+  {
+    "topic": "spender",
+    "source": "section:spender",
+    "text": ". Rank & Skin Shop / Beyond Shop Get Ophelia to 6\u2605 if you don't own her, then Legendary Relic Shards into Soulbinding Lance. Awaken Order Chests beat everything else in the shop. Be selective with skins \u2014 skip ones for rarely-used heroes or heroes whose power doesn't change with the skin. Oath & Fate Summons \u2014 Spender Strategy Investment priority order: Lucifer \u2192 8\u2605 , then Hela \u2192 8\u2605 (ideally with exclusive runes), an optional push to 9\u2605 for EX synergy (Lucifer is the better stat-sharing pick), then Victoria \u2192 8\u2605 (stop unless chasing 9\u2605 for EX). Lucifer's true power spike is 8\u2605 \u2014 no more basic attacks, and paired with Atropos she gets a permanent Pledge effect that can outdamage even a 10\u2605 legendary-rune Hela. Cleopatra is best acquired through the 4th Oath Recall each season rather than direct Fate focus \u2014 you'll earn roughly 300K diamonds per season (100K allocated to Fate), and Fate oc"
+  },
+  {
+    "topic": "spender",
+    "source": "section:spender",
+    "text": "gendary-rune Hela. Cleopatra is best acquired through the 4th Oath Recall each season rather than direct Fate focus \u2014 you'll earn roughly 300K diamonds per season (100K allocated to Fate), and Fate occurs once per normal season (twice during CNY/Anniversary/Christmas events). Spending is always optional here. Only spend what you're comfortable with, and remember \u2014 as the original guide puts it \u2014 life comes first, happy gaming."
+  },
+  {
+    "topic": "gear",
+    "source": "section:gear",
+    "text": "Gearing Runes, Relics & Accessories Gear decisions compound \u2014 the wrong rune type on the wrong hero wastes real currency. Use the framework below, then check any specific hero or relic in the searchable tables. Rune Priority Framework From \"must-have\" to \"absolute skip\" Must Have (paid runes) Top priority \u2014 both the hero and the rune excel across multiple modes, giving the best return for currency spent. Core Alternative Strong runes and heroes, just narrower in scope than the must-haves. This list is ordered \u2014 work top to bottom. Strong Runes, PvP-Mostly Worth building if PvP is your focus; lower value if you're primarily a PvE player. Team / Meta Dependent Too niche or team-specific to be a default priority. Only build these if the current meta requires it or you have a specific team in mind. Strong Hero, OK Runes The rune itself isn't broken \u2014 the hero is just so good and so commonly"
+  },
+  {
+    "topic": "gear",
+    "source": "section:gear",
+    "text": "a default priority. Only build these if the current meta requires it or you have a specific team in mind. Strong Hero, OK Runes The rune itself isn't broken \u2014 the hero is just so good and so commonly used that strengthening them is worth it anyway. Epic is fine; legendary isn't required. Whale Territory Too expensive for most players, but a legitimate investment for whales chasing PvP consistency by reducing RNG. Substats matter as much as rune type: most heroes want flat ATK as substat 1, with Cure Rate or Crit RES Rate as a common substat 2 once you cross 11\u2605. Use the searchable table below to check any hero's exact recommendation. Hero Primary Rune Secondary Impact Relic Priority \u2014 High-Value Chests Paid events / Mystic Forge Thunderbelt \u26053+ (can stop there if don't care for PvP) Improves significantly with more investment beyond \u26053. At just \u26053 clears entire Celestial Trials and decen"
+  },
+  {
+    "topic": "gear",
+    "source": "section:gear",
+    "text": "alue Chests Paid events / Mystic Forge Thunderbelt \u26053+ (can stop there if don't care for PvP) Improves significantly with more investment beyond \u26053. At just \u26053 clears entire Celestial Trials and decent chunk of other PvE content. Needs high-stars to justify its PvP usage. $ Paid Banner \u26053 / \u26055 / \u26057 / \u26059 Banner \u26055 is the only relic that is currently locked behind money that is top tier, absolute priority when spending money, the rest can be gotten for free with the time. $ Paid Planar Gate \u26052 + Not really a \"must\" anywhere yet, but might become relevant, as of right now, nice to have. $ Paid Kusanagi \u26052 / \u26056 / \u26058 Strong, cheap upgrade and top priority for paid relics. Only high spenders/whales should go beyond \u26052. Free Magatama \u26053 / \u26055 / \u26056 / \u26057 / \u26058 (PvP) Now that it\u2019s available in F2P chests, Kusanagi/Banner takes higher paid priority. Still worth spending on for whales due to strong sc"
+  },
+  {
+    "topic": "gear",
+    "source": "section:gear",
+    "text": "s should go beyond \u26052. Free Magatama \u26053 / \u26055 / \u26056 / \u26057 / \u26058 (PvP) Now that it\u2019s available in F2P chests, Kusanagi/Banner takes higher paid priority. Still worth spending on for whales due to strong scaling all the way to \u26058. Free Pharaoh\u2019s Sarcophagus \u26052 / \u26053 / \u26054 Strong relic, scales well with spending, and pairs well with Pandora/Eudora. Free Gleipnir \u26055 / \u26057 Recommended for higher-investment players. Enables R1 ultimate setups (cheese strategy). Free Soulbinding Lance \u26053 / \u26055 / \u26057 / \u26059 Lower priority; can be cheaply upgraded via Advanced Relic Decree II or for free through rebate chests. Free Call of the Origin Sea \u26052 / \u26056 / \u26058 Requires the Divine Scepter for its full potential. $ Paid Nightstalker Don't get it Absolutely does nothing without Lucifer. $ Paid Relic Priority \u2014 Old Generation Seasonal Shop / Rift Odyssey Forbidden Chest \u26053 / \u26056 / \u26059 One of the best PvP relics, too cheesy"
+  },
+  {
+    "topic": "gear",
+    "source": "section:gear",
+    "text": "ghtstalker Don't get it Absolutely does nothing without Lucifer. $ Paid Relic Priority \u2014 Old Generation Seasonal Shop / Rift Odyssey Forbidden Chest \u26053 / \u26056 / \u26059 One of the best PvP relics, too cheesy and requires 9-stars. Free Python's Mirror \u26055 + A good relic for survival, can be played as Chrono as well. Free Knight\u2019s Edge \u26051 Should already be obtained via beginner missions. Free Plague Bow \u26053 Useful for debuff-focused comps and one of the better Holy Shield providers. Free Hand of Tyr \u26051 / \u26053 Good long-term value, usable PVE but not as much as before. Free Famine Scales \u26051 / \u26052 / \u26055 Provides decent debuff removal as well as heal, used in Doom teams. Free Svalin\u2019s Shield \u26053 Solid defensive option. Free Death Scythe \u26053 Strong offensive relic. Free Laevateinn \u26059 Good early fight silence. Free Relic Tier List 49 relics across 6 content types # Relic Overall PvP Rift Odyssey Min\u2605 Accessor"
+  },
+  {
+    "topic": "gear",
+    "source": "section:gear",
+    "text": "e option. Free Death Scythe \u26053 Strong offensive relic. Free Laevateinn \u26059 Good early fight silence. Free Relic Tier List 49 relics across 6 content types # Relic Overall PvP Rift Odyssey Min\u2605 Accessories: Stat Priority 1st \u2014 Accuracy (top priority both modes; PvE supports apply it before main DPS act) 2nd \u2014 ATK (higher ATK = higher heals/shields/buffs/Pledge) 3rd \u2014 Accuracy vs. Dodge meta (PvP) 4th \u2014 Ult DMG reduction (counters today's ult-spammers like Pandora, Diana, Eve, Odin) 5th \u2014 Sustain, especially for Doomsdayers Skip entirely: flat Defense (useless in both PvP/PvE), HP/round recovery (easily replaced by healing), and Crit DMG reduction past epic rarity. Hope Tree Quick Setup Right side Position 3 \u2192 2/2/3 \u2014 enough for Rift Odyssey; Tombs may eventually want 5/5. Position 2 \u2192 1/2/2 \u2014 grants 2 Holy Shields per round, great survival. Position 5 \u2192 2/2/5 \u2014 only if your goal is PvP. Le"
+  },
+  {
+    "topic": "gear",
+    "source": "section:gear",
+    "text": "ide Position 3 \u2192 2/2/3 \u2014 enough for Rift Odyssey; Tombs may eventually want 5/5. Position 2 \u2192 1/2/2 \u2014 grants 2 Holy Shields per round, great survival. Position 5 \u2192 2/2/5 \u2014 only if your goal is PvP. Left side Position 5 \u2192 5/2/5 \u2014 key for Tombs/RO; always place your main DPS here (Pandora, Eudora). Position 1 \u2192 5/0/0 \u2014 pure energy focus, since HP doesn't matter for RO. Red (seasonal) Hope Tree: unlock all outer bonuses first \u2014 middle nodes barely matter early except Tombs +1/+3, which let you run all four Tombs each cycle. You get a free reset in week 1; use it to min-max for Dragon/Clash content. Primeval Realm: Boss Priority Hit Frost Beast , Lucarion , and Winged Knight first for their initial epic artifacts. Push Winged Knight specifically for the Surge Coffer (+300% ATK on Mystifiers). Grab the Mystifiers Band and the +200% Basic Attack artifact (buffs Pandora) from Lucarion, then the"
+  },
+  {
+    "topic": "gear",
+    "source": "section:gear",
+    "text": "ial epic artifacts. Push Winged Knight specifically for the Surge Coffer (+300% ATK on Mystifiers). Grab the Mystifiers Band and the +200% Basic Attack artifact (buffs Pandora) from Lucarion, then the Undying Shield and Counterattack Horn from Bride before stopping there. Corrupted Chief and Gryphon don't offer much for PvE \u2014 once your priority artifacts are secured, the rest is personal preference."
+  },
+  {
+    "topic": "synergy",
+    "source": "section:synergy",
+    "text": "Reference Synergies & Effects Glossary Three synergy systems run in parallel \u2014 Valkyrie, Faction, and Rune \u2014 each rewarding you for grouping certain heroes together. \"Preferred number\" is how many you typically want in one team to get full value. Valkyrie Synergies Glorians Run 3+ A very unique synergy which provides CC immunity, such as Bind, Stuns, Freeze but not Soul Devour/Phantom Illusion. It is exceptionally useful in seasonal PVP due to Banish effect. Doomsdayer Run 3+ The most broken seasonal PVP synergy for a lot of seasons in a row now. Excels with 3 Doomsdayer's Relic Synergies, I would advise to always run them with 3 Doom Relics. Valiantors Run 3+ Extremely viable in the early game, however falls off really very hard because of no good unit options, apart from 3/4. Requires Relic Synergy for the execute when running burst-type heroes. Mystifiers Run 3+ Very broken synergy wi"
+  },
+  {
+    "topic": "synergy",
+    "source": "section:synergy",
+    "text": "ame, however falls off really very hard because of no good unit options, apart from 3/4. Requires Relic Synergy for the execute when running burst-type heroes. Mystifiers Run 3+ Very broken synergy with a very low investment needed, good in both seasonal and non-seasonal content. Highly benefits from having 2 or 3 Mystifiers Relic Synergy active. Ethereals Run 2/3+ Decent in both PVP and PVE, however; they're 1/2 of the most high-cost demanding synergies, including legendary runes, relics and skins to be on competitive level. Avengers Run 4+ Primarily a PvP synergy team consisting of Phantom Avengers and/or Monarch Avengers, both being S+ tier in PvP. Costly, but worthy. Faction Synergies Royals Run 4+ The shield is a nice bonus, but it can often be countered. The real value lies in the DMG Boost and DMG Reduction, making it highly recommended to include as many Royals as possible in you"
+  },
+  {
+    "topic": "synergy",
+    "source": "section:synergy",
+    "text": "yals Run 4+ The shield is a nice bonus, but it can often be countered. The real value lies in the DMG Boost and DMG Reduction, making it highly recommended to include as many Royals as possible in your lineup. Dawnbringers Run 4+ This synergy is lackluster and not worth prioritizing unless required in specific game modes. It relies heavily on RNG, lacks consistency, and the heroes within this faction do not synergize effectively. Shadowarchs Run 3+ A decent synergy that excels primarily in PVP but can also perform well in PVE. It works best when paired with Avengers lineups. Verdians Run 3+ Similar to Dawnbringers but slightly better due to more viable pairings, such as Nawi, Lee, Twins, Doris, and Merlin. While not a synergy you'll actively pursue, it\u2019s worth considering when forming World Arena teams. Deviants Run 2.0 Gains benefits even with a single deployment, but ideally, you shoul"
+  },
+  {
+    "topic": "synergy",
+    "source": "section:synergy",
+    "text": "is, and Merlin. While not a synergy you'll actively pursue, it\u2019s worth considering when forming World Arena teams. Deviants Run 2.0 Gains benefits even with a single deployment, but ideally, you should aim for at least 2 or more Deviants. This ensures Holy Shields, an ATK boost, and the added benefit of Leech, making them more effective overall. Celestials Run 2.0 Even a single Celestial is valuable due to the ATK and Crit Rate boost, which can significantly impact the fight. However, their true strength lies in their ability to purify all buffs from enemies and remove debuffs from allies, making them a game-changing synergy. Rune Synergies Enchanters Run 2/3+ While this synergy can be fun to experiment with, it struggles against most competitive teams. You can use 2\u20133 Enchanters per team, but their overall impact is minimal in most battles. Strikers Run 2/3+ A solid Rune Synergy that be"
+  },
+  {
+    "topic": "synergy",
+    "source": "section:synergy",
+    "text": "o experiment with, it struggles against most competitive teams. You can use 2\u20133 Enchanters per team, but their overall impact is minimal in most battles. Strikers Run 2/3+ A solid Rune Synergy that benefits most heroes paired with them. you'll often find yourself using 2\u20133 Strikers in one of your teams or even building a full Striker-focused lineup. Monarchs Run 3+ The best Rune synergy, primarily for PvP but also highly effective in PvE. It was widely used to clear Penrose, Missions, and other content before the introduction of broken heroes. Phantoms Run 4+ An underrated Rune synergy that excels in PvP, making heroes like Franz and Minotaur valuable. Running 5 Phantoms paired with Dooms in Seasonal PvP is both fun and strong! Protectors Run 4+ Generally considered a weak Rune Synergy, though it has some niche potential when paired with Wukong Riposte-focused teams. Valkyrie Run 1.0 Ada"
+  },
+  {
+    "topic": "synergy",
+    "source": "section:synergy",
+    "text": "Seasonal PvP is both fun and strong! Protectors Run 4+ Generally considered a weak Rune Synergy, though it has some niche potential when paired with Wukong Riposte-focused teams. Valkyrie Run 1.0 Adaptive rune synergy, allowing you to pick any rune type based on your needs. This flexibility makes it one of the best rune synergies, as it can adapt to any situation or playstyle. Same rule is applied for the Valkyrie synergy. Effects Glossary 59 status effects & mechanics"
+  },
+  {
+    "topic": "beginner_roadmap",
+    "source": "beginner_steps",
+    "text": "Step 1 \u2014 Push the campaign first. Campaign stages are the gate for almost everything else \u2014 idle rewards, features, and content unlocks all sit behind story progress. Finish the tutorial, reach the city, then keep pushing the main storyline. Don't get distracted by side content until you've hit the walls campaign puts up naturally. Note that events running twice a season (weeks 4\u20135 and 7\u20138) are available from day one of your server, so they're worth planning around even early."
+  },
+  {
+    "topic": "beginner_roadmap",
+    "source": "beginner_steps",
+    "text": "Step 2 \u2014 Set up Bounties (Missions tab). Spend your first 2000 mission points getting Bounty level to 7, then prioritize Diamonds and Legendary shard tasks. Bounty points accrue passively, so there's no rush \u2014 but save your Epic and Legendary tier tasks until you actually need them for a quest. Bounty levels only count tasks of their own tier or higher, so finishing a lower-tier task early doesn't progress a higher quest."
+  },
+  {
+    "topic": "beginner_roadmap",
+    "source": "beginner_steps",
+    "text": "Step 3 \u2014 Advanced Summons & your first rebates. Advanced Summon II is your main source of non-royal heroes. In your first two weeks, do 600 summons and pick Atropos and Catrina from the selector tickets, saving any leftover scrolls for the main rebate that unlocks right after. Once that rebate is live, do 400 summons and grab Atropos and Doris; repeat until Doris hits 7\u2605, then switch to 300-pull rebates for seasonal hero shards. Meta E/W/E heroes mostly come from events rather than this pool, so you won't be stuck waiting on them for long."
+  },
+  {
+    "topic": "beginner_roadmap",
+    "source": "beginner_steps",
+    "text": "Step 4 \u2014 Relic Rebate (unlocks day 7). Skip the beginner rebate (Hand of Tyr is outdated) \u2014 just do 1\u20135 summons to clear the Relic Trial in week 2, then save scrolls for the main rebate and summon in batches of 100/200/300. Free-to-play priority order: Magatama \u2192 \u26053 Soulbinding Lance \u2192 \u26053 Forbidden Chest \u2192 \u26053 Whip \u2192 \u26051/\u26052 Cauldron \u2192 \u26052 Underworld Key \u2192 \u26051/\u26053 Umbra's Torch \u2192 \u26053/\u26054 Judgment Blades \u26053, then keep pushing Soulbinding Lance toward \u26055\u20137 for consistency. Cosmic Gourd is a skip early \u2014 it only matters later with Wukong/Elisha/Dahlia in a bulky Monarch comp. Chrono relics matter a lot for World Arena, so prioritize them through rebate chests if you missed them in selectors."
+  },
+  {
+    "topic": "beginner_roadmap",
+    "source": "beginner_steps",
+    "text": "Step 5 \u2014 Oracle Rebate \u2014 the same rule, every time. Always summon in batches of 15, and always on the Deviant or Celestial synergy banner \u2014 never the regular banner. This rule doesn't change as you progress. Spend Oracle currency following the hero priority table below. For Synergy Summons specifically: never buy scrolls with diamonds or real money, save free scrolls for the week 7 Guild Challenge, and aim for Glorian synergy \u2014 Nawi is the best target in that 50/50 pool. Your first 20 synergy summons appear to be scripted; you can buy 20 cheap ones in Treasure Hunt to guarantee a free Lancelot."
+  },
+  {
+    "topic": "beginner_roadmap",
+    "source": "beginner_steps",
+    "text": "Step 6 \u2014 Early team comp: Valiantors or Mystifiers. Omniheroes barely uses true \"roles\" \u2014 it's really just supports and DPS, and speed decides turn order (skins boost speed, and effects like Gaia's passive or Astrid's double-ultimate can flip a fight). The standard early comp is Valiantors: Diana and Jerald as your carries (Jerald in slot 4 so his ability hits all five enemies), backed by two more Valiantors \u2014 usually Atropos + Ashlyn/Themis \u2014 plus one strong PDMG dealer from your summons. This setup carries roughly the first 14 days. If you got lucky on Mystifiers (Lancelot, Emily, Bastett) instead, four Mystifiers plus Atropos performs just as well and is easier to pilot."
+  },
+  {
+    "topic": "beginner_roadmap",
+    "source": "beginner_steps",
+    "text": "Step 7 \u2014 Talents, Sanctuary of Eve & rune cycling. Talents only activate synergy at 7\u2605+, so prioritize heroes who are already there. Don't max talents to 50/50 \u2014 stop at 41/50 each side, it's inefficient beyond that, and only invest heavily once a hero is 11\u2605 or 12\u2605. In Sanctuary of Eve, keep your top 5 heroes evenly leveled (leveling, gear, and refinement are shared) and prioritize weapon upgrades. For rune cycling: equip runes on an 8\u2605 hero during events like Goddess Trials, activate the rune synergy in the archive, then unequip and repeat for your next hero \u2014 this lets a small rune pool unlock synergy for many heroes."
+  },
+  {
+    "topic": "beginner_roadmap",
+    "source": "beginner_steps",
+    "text": "Step 8 \u2014 Game-mode quick hits. Celestial Trials \u2014 goal is level 71; a reliable team is Dahlia, Atropos, Elisha, Mulan, Gaia (it eases up over time). Dungeon Maniac \u2014 Leviathan at 7\u2605 (9\u2605 works better) plus two counters such as Macaria & Leandra clears this easily. Labyrinth \u2014 your relic ticket source, resets every 2 days; clear the lowest difficulty and climb. Lost City \u2014 needs specific units per stage; strong all-rounders are Wu Zetian (2-2 runes), Elisha, Pandora, Victoria, Hela, Hades, Gaia. Rift Odyssey \u2014 gets easier following the priority guides; expect a full clear by month two. Palace of Penrose \u2014 key source of upgrade materials, push with clear records."
+  },
+  {
+    "topic": "beginner_roadmap",
+    "source": "beginner_steps",
+    "text": "Step 9 \u2014 Newcomer Trials & the Valkyrie Synergy Archive trick. Most newcomer trial tasks auto-complete just from playing \u2014 only a handful need manual reading. The Relic Trial (unlocks day 7) is F2P-friendly: 7 free summons plus 1 saved scroll guarantees a 2\u2605 Orpheus Lyre relic. For the Synergy Archive, the F2P goal is 200K points. Buy and max the Flashback Watches in the Merchant Guild market (500 diamonds each, up to 3+), then upgrade fodder heroes to 9\u2605 one at a time \u2014 activate their Archive Power for points, then use a watch to roll them back to 5\u2605 and repeat on the next hero. This lets a small pool of fodder generate points indefinitely. Good fodder picks: Bjorn, Jerald, Yasuke (Empire) or Bojji, Diana, Stannard (Woodland) \u2014 skip Eclipse."
+  },
+  {
+    "topic": "beginner_roadmap",
+    "source": "beginner_steps",
+    "text": "Step 10 \u2014 Login & selector picks, day by day. Day 7 \u2014 Elmer, paired with a Goddess ticket copy for a free 7\u2605, great for Rift Odyssey. Day 14 \u2014 Elowyn (or Karnak if you already run Elisha/Bai, Elowyn if your RO season favors Lamia). Day 21 \u2014 Astrid, strongest at 6\u2605, enables the Astrid\u2013Seraphina\u2013Atropos speed combo. Day 28 \u2014 Lamia, great for Rift Odyssey. Day 35 \u2014 Althea, the best pick available, a core Avenger. Day 42 \u2014 Seraphina, works from 6\u2605 on speed alone, pairs with Astrid/Atropos."
+  },
+  {
+    "topic": "hero:Event Start Tsuki",
+    "source": "heroes",
+    "text": "HERO Event Start Tsuki (context: beginner). Stars: Min 7\u2605 \u2192 Ideal 7\u2605. Source: Oracle Shop Event CardCheap & effective early game with filler and easy-to-get Mystifiers [Dullahan, Bastet, Emily..] Best beginner's start if starting with the event selector which has her, purchase the 2nd copy for Oracle's and snowball to infinity."
+  },
+  {
+    "topic": "hero:Event Start Jorm",
+    "source": "heroes",
+    "text": "HERO Event Start Jorm (context: beginner). Stars: Min 7\u2605 \u2192 Ideal 9\u2605. Source: Oracle Shop Event CardIf you decide to not go for Tsuki 7 with the Event selector card, you can go for Jorm, Jorm will struggle more in the Palace of Penrose rush, but should give better results in the Celestial Trials rush Requires more thinking, but results in better game start than Jorm (weak in PvP)"
+  },
+  {
+    "topic": "hero:Elisha",
+    "source": "heroes",
+    "text": "HERO Elisha (context: beginner). Stars: Min 6\u2605 \u2192 Ideal 8\u2605. Source: If you did not start during Event DD Selector, start with a 6-star Elisha from the Oracle Shop.A content-clearing machine; effective at 6* If starting with Elisha, she must be first to 7-stars because a 6-stars A. Dorabella doesn't cut it. 6\u2605 \u2013 Provides strong teamwide buffs. 7\u2605 \u2013 Becomes a carry unit (weaker than Pandora)."
+  },
+  {
+    "topic": "hero:Arc. Dorabella",
+    "source": "heroes",
+    "text": "HERO Arc. Dorabella (context: beginner). Stars: Min 7\u2605 \u2192 Ideal 9\u2605. Source: Oracle ShopDoes require 7-stars to be top tier, so only get her once you've either Tsuki 7 + Elisha 6 or Jorm 7 + Elisha 6."
+  },
+  {
+    "topic": "hero:Babylon",
+    "source": "heroes",
+    "text": "HERO Babylon (context: beginner). Stars: Min \u2192 Ideal. Source: See Tier List for full ratingHigh-tier early pick \u2014 build alongside the others on this list."
+  },
+  {
+    "topic": "hero:Pandora",
+    "source": "heroes",
+    "text": "HERO Pandora (context: beginner). Stars: Min 7\u2605 \u2192 Ideal 9\u2605. Source: Oracle Shop Event CardHas insane scaling even at low star level (7\u2605), and becomes significantly stronger at 8/9/10\u2605, especially with exclusive runes. Best Single-Target DPS."
+  },
+  {
+    "topic": "hero:Leviathan",
+    "source": "heroes",
+    "text": "HERO Leviathan (context: beginner). Stars: Min 7\u2605 \u2192 Ideal 9\u2605. Source: Oracle Shop Event CardHigh reflect rate lets her cheese a good amount of PVE. Also serves as a decent Tsuki counter \u2014 somewhat unreliable at 7\u2605, but still effective."
+  },
+  {
+    "topic": "hero:S. Aiush",
+    "source": "heroes",
+    "text": "HERO S. Aiush (context: beginner). Stars: Min 7\u2605 \u2192 Ideal 9\u2605. Source: Oracle ShopPretty good unit due to extra combo attack to all allies (work on Pledge too) and requirement in RO."
+  },
+  {
+    "topic": "hero:Behemoth",
+    "source": "heroes",
+    "text": "HERO Behemoth (context: beginner). Stars: Min 7\u2605 \u2192 Ideal 9\u2605. Source: Oracle ShopStrong in PVP, decent in PVE once she dies to provide the buffs, slightly cheaper than WuZ early on but WuZ with 2-2 runes replace her eventually. Not really used much in PvE so when spending on her be aware it's purely PvP."
+  },
+  {
+    "topic": "hero:Ophelia",
+    "source": "heroes",
+    "text": "HERO Ophelia (context: beginner). Stars: Min 6\u2605 \u2192 Ideal 7\u2605. Source: Get her from the Abyss 100 Card first!Pairs well with any HP% inc. hero, with incredible value due to HP-to-ATK conversions. Sanctuary is a nice bonus but not essential. A must-have for any kind of PVE. A high value hero in PVE even till late-game, usable in PVP."
+  },
+  {
+    "topic": "hero:Gaia",
+    "source": "heroes",
+    "text": "HERO Gaia (context: beginner). Stars: Min 6\u2605 \u2192 Ideal 7\u2605. Source: Guild ShopWorks amazingly due to Damage Reduction and Ignore Damage Reduction. 7* Is required only for PVP. 6\u2605 \u2013 Provides strong teamwide buffs. 7\u2605 \u2013 Provides a speed advantage, which is big but only in PVP (ignore PVP until you can clear RO)."
+  },
+  {
+    "topic": "hero:Wu Zetian",
+    "source": "heroes",
+    "text": "HERO Wu Zetian (context: beginner). Stars: Min 6\u2605 \u2192 Ideal 7\u2605. Source: Merit ShopSimilar to Aphrodite, but usable from 6* in most PVE. However, she greatly benefits from exclusive runes for improved survivability. Usable at 6 in both PVE and PVP, but excels with 2 Epic 2 Legendary Exclusive Runes."
+  },
+  {
+    "topic": "hero:Aphrodite",
+    "source": "heroes",
+    "text": "HERO Aphrodite (context: beginner). Stars: Min 7\u2605 \u2192 Ideal 8\u2605. Source: Merit Shop (after Wu Zetian)At 7*, she unlocks her Phantom Illusion effect, making her viable in both PVP and PVE. Ideally, she benefits most from reaching 8* for Monarch synergy. You can pair her with any team anywhere. The PVP Queen, requires 7* and slots in ANY team. Get her to 8* for Monarch Synergy as well!"
+  },
+  {
+    "topic": "hero:Hades",
+    "source": "heroes",
+    "text": "HERO Hades (context: beginner). Stars: Min 7\u2605 \u2192 Ideal 8\u2605. Source: Guild Shop (after Gaia 6)At 7*, he unlocks his Devour effect, making him viable in both PVP and PVE. Ideally, he benefits from having legendary (or 2-2) runes for prolonged fights. Requires 7* to be usable in PVE and legendary runes for PVP."
+  },
+  {
+    "topic": "hero:Dahlia",
+    "source": "heroes",
+    "text": "HERO Dahlia (context: beginner). Stars: Min 6\u2605 \u2192 Ideal 7\u2605. Source: Get her from the Hell 100 or any other selector cardsSlowly losing out on her value but still can be found in the clear records 6\u2605 \u2013 Sufficient if relying on RNG. 7\u2605 \u2013 Guarantees 100% copy buffs. 8\u2605 \u2013 Purely for PvP Phantoms"
+  },
+  {
+    "topic": "hero:Mulan",
+    "source": "heroes",
+    "text": "HERO Mulan (context: beginner). Stars: Min 7\u2605 \u2192 Ideal 8\u2605. Source: Yggdrasil Shop + Hell 100 Selector (if needed)Strong but out-dated (there's better options) No longer needed due to Power Creep & Burn not mattering much in PvE"
+  },
+  {
+    "topic": "hero:Astrid",
+    "source": "heroes",
+    "text": "HERO Astrid (context: beginner). Stars: Min 6\u2605 \u2192 Ideal 8\u2605. Source: Login Selector Abyss Shop RO CardHer unique skill (double ultimate for the hero casting second) remains useful everywhere, most commonly paired with Atropos or Cleopatra for higher ATK boosts. In Niche category because she's no longer worth spending Oracles on."
+  },
+  {
+    "topic": "hero:Elmer",
+    "source": "heroes",
+    "text": "HERO Elmer (context: beginner). Stars: Min 7\u2605 \u2192 Ideal 8\u2605. Source: Get him from the Day 7 Selector Card to 6* and with the Goddess Trials card to 7*Staple in RO for surivaval once paired with the Undying Shield Artifact. Easy to get to 7* for basically, free."
+  },
+  {
+    "topic": "hero:Elowyn",
+    "source": "heroes",
+    "text": "HERO Elowyn (context: beginner). Stars: Min 6\u2605 \u2192 Ideal 8\u2605. Source: Day 14 Selector CardNiche being RO due to multiple actions. Mainly a Lamia bot in PVE although she's great due to Awaken buff."
+  },
+  {
+    "topic": "hero:Lamia",
+    "source": "heroes",
+    "text": "HERO Lamia (context: beginner). Stars: Min 7\u2605 \u2192 Ideal 8\u2605. Source: Day 28 Selector Ygg ShopNiche being RO due to multiple actions. Sometimes niche in RO."
+  },
+  {
+    "topic": "hero:Sarcophagus",
+    "source": "heroes",
+    "text": "HERO Sarcophagus (context: f2p). Stars: \u26052 / \u26053 for PvP. Best booster for ult casters (Pandora, Arc. Dora, Eudora..) Free"
+  },
+  {
+    "topic": "hero:Kusanagi",
+    "source": "heroes",
+    "text": "HERO Kusanagi (context: f2p). Stars: \u26052 / \u26056 / \u26058. Free"
+  },
+  {
+    "topic": "hero:Magatama",
+    "source": "heroes",
+    "text": "HERO Magatama (context: f2p). Stars: \u26053 / \u26055 / \u26056 / \u26057 / \u26058. First priority for F2P players. Free"
+  },
+  {
+    "topic": "hero:Soulbinding Lance",
+    "source": "heroes",
+    "text": "HERO Soulbinding Lance (context: f2p). Stars: \u26053 (then \u26055\u20137). Upgrade gradually over time, arguably same value as Magatama in the early game due to RO action related boss-types. Free"
+  },
+  {
+    "topic": "hero:Cosmic Mirror",
+    "source": "heroes",
+    "text": "HERO Cosmic Mirror (context: f2p). Stars: \u26052 +. Good both PvE and PvP. $ Paid"
+  },
+  {
+    "topic": "hero:Cauldron",
+    "source": "heroes",
+    "text": "HERO Cauldron (context: f2p). Stars: \u26052. Early-mid priority for sustain. Free"
+  },
+  {
+    "topic": "hero:Forbidden Chest",
+    "source": "heroes",
+    "text": "HERO Forbidden Chest (context: f2p). Stars: \u26053. Excellent PvP relic and PvE relic for 2nd team, multicast allows double Holy Shields from the Swords. Available in the lesser tier relic choices. Free"
+  },
+  {
+    "topic": "hero:Ocean's Maw",
+    "source": "heroes",
+    "text": "HERO Ocean's Maw (context: f2p). Stars: \u26052 +. A needed relic for the relic crusades, okay-ish in PvP. Free"
+  },
+  {
+    "topic": "hero:Divine Scepter",
+    "source": "heroes",
+    "text": "HERO Divine Scepter (context: f2p). Stars: \u26052 up to \u26057. One of the best CC & Debuff removals in the game at just 2-stars. More for PvP. $ Paid"
+  },
+  {
+    "topic": "hero:Python's Mirror",
+    "source": "heroes",
+    "text": "HERO Python's Mirror (context: f2p). Stars: \u26055 +. A good relic for survival, can be played as Chrono as well. Free"
+  },
+  {
+    "topic": "hero:Vanquisher",
+    "source": "heroes",
+    "text": "HERO Vanquisher (context: f2p). Stars: \u26058. PvP niche pick for counter-pick lobby. Free"
+  },
+  {
+    "topic": "hero:Judgment Blades",
+    "source": "heroes",
+    "text": "HERO Judgment Blades (context: f2p). Stars: \u26053 / \u26059. Balanced damage utility relic, needed for the relic crusades. Free"
+  },
+  {
+    "topic": "hero:Whip",
+    "source": "heroes",
+    "text": "HERO Whip (context: f2p). Stars: \u26051 / \u26052. Early pickup for utility. Free"
+  },
+  {
+    "topic": "hero:Umbra\u2019s Torch",
+    "source": "heroes",
+    "text": "HERO Umbra\u2019s Torch (context: f2p). Stars: \u26053 / \u26054 / \u26058. Good PvP relic against no Phoenix & in non-seasonal content. Free"
+  },
+  {
+    "topic": "hero:Underworld Key",
+    "source": "heroes",
+    "text": "HERO Underworld Key (context: f2p). Stars: \u26053 / \u26059. Pure PvP relic, really only shines at 9-stars. Free"
+  },
+  {
+    "topic": "hero:Dragonblood Roar",
+    "source": "heroes",
+    "text": "HERO Dragonblood Roar (context: f2p). Stars: \u26052. PvP niche pick, synergy filler Free"
+  },
+  {
+    "topic": "hero:Frostclaw",
+    "source": "heroes",
+    "text": "HERO Frostclaw (context: f2p). Stars: \u26053. Good relic, recommended up to \u26054. Mostly serves as a synergy bot. Free"
+  },
+  {
+    "topic": "hero:Ra\u2019s Barque",
+    "source": "heroes",
+    "text": "HERO Ra\u2019s Barque (context: f2p). Stars: \u26053. Lower investment priority but useful to \u26053, decent HP boost to the team, but skippable Free"
+  },
+  {
+    "topic": "hero:Lucifer",
+    "source": "heroes",
+    "text": "HERO Lucifer (context: endgame). Stars: 9 -> Move to other Fate. Fate Summon EventHelps in everything; PVP + PVE, can be slot into any team and makes it significantly better"
+  },
+  {
+    "topic": "hero:Hela",
+    "source": "heroes",
+    "text": "HERO Hela (context: endgame). Stars: 9 -> Move to other Fate. Fate Summon EventHelps in everything; PVP + PVE, can be slot into any team and makes it significantly better"
+  },
+  {
+    "topic": "hero:Victoria",
+    "source": "heroes",
+    "text": "HERO Victoria (context: endgame). Stars: 8 -> Move back to Lucifer. Fate Summon EventHelps in everything; PVP + PVE, can be slot into any team and makes it significantly better"
+  },
+  {
+    "topic": "hero:Babylon",
+    "source": "heroes",
+    "text": "HERO Babylon (context: endgame). Stars: 12 > 10 > 9. Oracle ShopMust have for both PVP & PVE [RO] - Bunch of actions and DMG boost"
+  },
+  {
+    "topic": "hero:Arcane Dorabella",
+    "source": "heroes",
+    "text": "HERO Arcane Dorabella (context: endgame). Stars: 10 > 9. Oracle ShopTop tier both PVP & PVE - A must have hero for everything 10-stars only for PVP, for everything else 9-stars is enough"
+  },
+  {
+    "topic": "hero:Asmodeus",
+    "source": "heroes",
+    "text": "HERO Asmodeus (context: endgame). Stars: 12 > 10 > 9 > 8. Oath RecallA better Gaia starting at 8-stars, and a far better Gaia at 10-stars and above, especially with exclusive runes."
+  },
+  {
+    "topic": "hero:Primordial Arkdina",
+    "source": "heroes",
+    "text": "HERO Primordial Arkdina (context: endgame). Stars: 12 > 10 > 9 > 8. Oracle ShopTop PVP hero - a must have for both WA & Foggy competition, key part of many teams for survival"
+  },
+  {
+    "topic": "hero:Venus",
+    "source": "heroes",
+    "text": "HERO Venus (context: endgame). Stars: 9 > 8. Oracle ShopMakes Ethereals deadly in PVP - close to unbeatable, her Oath Force isn't all that \"justified\" as it is for the others"
+  },
+  {
+    "topic": "hero:Eve",
+    "source": "heroes",
+    "text": "HERO Eve (context: endgame). Stars: 9 > 8. Oracle ShopThe strongest Mystifier hero in the game right now, if you want your Mystifiers to have any odds of winning, you'll want her."
+  },
+  {
+    "topic": "hero:Ascended Bastett",
+    "source": "heroes",
+    "text": "HERO Ascended Bastett (context: endgame). Stars: 12 > 10 > 9 > 8. Oracle ShopAfter the recent hotfix on her Oath force, she's quite OP in Mystifiers."
+  },
+  {
+    "topic": "hero:Hera",
+    "source": "heroes",
+    "text": "HERO Hera (context: endgame). Stars: 12 > 10 > 9 > 8. Oracle ShopTop PVP hero - a must have for both WA & Foggy competition, key part in Avenger - Phantoms and only really usable there."
+  },
+  {
+    "topic": "hero:Tiamat",
+    "source": "heroes",
+    "text": "HERO Tiamat (context: endgame). Stars: 12 > 10 > 9 > 8. Selectors Oracle ShopOften mandatory hero for the RO boss stages, other than that she's a key part of Mystifier's team in the PVP"
+  },
+  {
+    "topic": "hero:Sourceborn Marina",
+    "source": "heroes",
+    "text": "HERO Sourceborn Marina (context: endgame). Stars: 12 > 10 > 9 > 8. Oracle ShopUnique Oath Force; countering PI reliably and bringing +2 Glorians is insane value - only for PVP players. She doesn't bring a lot of value, if any, in PVE."
+  },
+  {
+    "topic": "hero:Susanoo",
+    "source": "heroes",
+    "text": "HERO Susanoo (context: endgame). Stars: 12 > 10 > 9. Oracle ShopAfter the bug-fix on Oath force, she's the 2nd best Doom hero"
+  },
+  {
+    "topic": "hero:Loki",
+    "source": "heroes",
+    "text": "HERO Loki (context: endgame). Stars: 9.0. Oracle ShopA perfect balance between PVP and PVE; filler hero that slots majority of the teams."
+  },
+  {
+    "topic": "hero:Behemoth",
+    "source": "heroes",
+    "text": "HERO Behemoth (context: endgame). Stars: 12 > 10 > 8. Selectors Oracle ShopStrong Oath Force - Strong hero."
+  },
+  {
+    "topic": "hero:Sovereign Aiushtha",
+    "source": "heroes",
+    "text": "HERO Sovereign Aiushtha (context: endgame). Stars: 9.0. Oracle ShopOath Force is barely felt in her case after the loss of seasonal stats, only worth getting up to 9-stars for the +2 Dooms."
+  },
+  {
+    "topic": "hero:Everhunt Diana",
+    "source": "heroes",
+    "text": "HERO Everhunt Diana (context: endgame). Stars: 12 > 10 > 8. Oracle ShopSolid in PVP and high-end PVE [Palace/LC/RO] - other than that, she's easily replaced by Ophelia in PVE, so this hero is mostly for low-spenders, for F2P's only ok to invest if already own her at 6-stars."
+  },
+  {
+    "topic": "hero:Jormungand",
+    "source": "heroes",
+    "text": "HERO Jormungand (context: endgame). Stars: 12 > 10. Selectors Oracle ShopOath Force is okay-ish hence why the 'Middle' tier - only worth taking if you're done with the majority of the heroes at above"
+  },
+  {
+    "topic": "hero:Leviathan",
+    "source": "heroes",
+    "text": "HERO Leviathan (context: endgame). Stars: 9.0. Selectors Oracle ShopTerrible Oath force; peaks at 9-stars due to her reflect skill, should stay at that until she's more viable in shops & selectors."
+  },
+  {
+    "topic": "hero:Amaterasu",
+    "source": "heroes",
+    "text": "HERO Amaterasu (context: endgame). Stars: 10 > 9 > 8. Selectors Oracle ShopWorth investing if Venus is acquired, but not a \"must-own\""
+  },
+  {
+    "topic": "hero:Isis",
+    "source": "heroes",
+    "text": "HERO Isis (context: endgame). Stars: 12 > 10 > 8. Selectors Oracle ShopStrong Oath force, strong hero - but a bit old, hard to justify spending Oracles on her when there's better heroes in the shop to work towards."
+  },
+  {
+    "topic": "hero:Izanami",
+    "source": "heroes",
+    "text": "HERO Izanami (context: endgame). Stars: 12 > 10 > 9 > 8. Oath RecallIs just a slighly \"worse\" Elisha."
+  },
+  {
+    "topic": "hero:Ying Zheng",
+    "source": "heroes",
+    "text": "HERO Ying Zheng (context: endgame). Stars: 12 > 10 > 8. 4th Oath RecallOnly worth investing once you enter the PVP competitive zone, completely useless in PVE and only serves as an Avenger filler hero that is often crucial for the battle win/loss"
+  },
+  {
+    "topic": "hero:Odin",
+    "source": "heroes",
+    "text": "HERO Odin (context: endgame). Stars: 10.0. Selectors Oracle ShopOnly worth getting up to 10-stars for PVP; otherwise keep her at 9-stars."
+  },
+  {
+    "topic": "hero:Tsukuyomi",
+    "source": "heroes",
+    "text": "HERO Tsukuyomi (context: endgame). Stars: 12 > 10 > 9 > 7. Selectors Oracle ShopGood Oath Force but the difference between 7 to 12-stars is really small, not justified the investment until she becomes \"easier\" to get."
+  },
+  {
+    "topic": "hero:Death Knight",
+    "source": "heroes",
+    "text": "HERO Death Knight (context: endgame). Stars: 9.0. Oracle ShopOnly really good with E. Diana & Pandora in PVP/PVE, not really a mandatory hero for anything, skippable, but good to have \"just in case\" at 9-stars for the future."
+  },
+  {
+    "topic": "hero:Eudora",
+    "source": "heroes",
+    "text": "HERO Eudora (context: endgame). Stars: 8.0. 4th Oath RecallOutdated & replaced by Arc. Dorabella; still a good hero for 2nd Ethereals, unfortunately requires Legendary Exclusive Runes to be viable & skin for PVP."
+  },
+  {
+    "topic": "hero:Pandora",
+    "source": "heroes",
+    "text": "HERO Pandora (context: endgame). Stars: 9.0. Selectors Oracle ShopHer Oath force doesn't justify the investment; long-term, you'll get her up to 12-stars with the free selectors from RO/events"
+  },
+  {
+    "topic": "hero:Elisha",
+    "source": "heroes",
+    "text": "HERO Elisha (context: endgame). Stars: 8.0. Selectors Oracle ShopOath Force is bad - but okay now due to Venus, only justifiable going above 8-stars to 10-stars in a case with Venus."
+  },
+  {
+    "topic": "hero:Gaia",
+    "source": "heroes",
+    "text": "HERO Gaia (context: endgame). Stars: 8.0. Selectors Oracle ShopWork on her with RO selectors and/or Guild shop, 12-star's is ok."
+  },
+  {
+    "topic": "hero:Cleopatra",
+    "source": "heroes",
+    "text": "HERO Cleopatra (context: endgame). Stars: 9 > 8. 4th Oath RecallOutdated, only used in PVP as a filler and Tombs or PVE for more than 4-team content."
+  },
+  {
+    "topic": "hero:Bahamut",
+    "source": "heroes",
+    "text": "HERO Bahamut (context: endgame). Stars: 9.0. Selectors Oracle ShopSolid in Protectors for providing CC + 3 Glorians [if EX'd] but not a good Oath Force"
+  },
+  {
+    "topic": "hero:Lilith",
+    "source": "heroes",
+    "text": "HERO Lilith (context: endgame). Stars: 9.0. Selectors Oracle ShopOnly used in the Ethereals as a filler - not mandatory, hard to fit in other teams, also has terrible Oath Force"
+  },
+  {
+    "topic": "hero:Hecate",
+    "source": "heroes",
+    "text": "HERO Hecate (context: endgame). Stars: 10.0. Selectors Oracle ShopHard to fit in any Avengers due to poor rune synergy, good hero done wrong, not worth summoning on"
+  },
+  {
+    "topic": "hero:RA",
+    "source": "heroes",
+    "text": "HERO RA (context: endgame). Stars: 9.0. Selectors Oracle ShopIt's only usability is RO but even then is not a must, skip - on top of that her Oath Force is bad"
+  },
+  {
+    "topic": "hero:Fenrir",
+    "source": "heroes",
+    "text": "HERO Fenrir (context: endgame). Stars: 12 > 10 > 8. Selectors Oracle ShopOnly usable on whale accounts and even then there's better options, skip unless you wanna be funny"
+  },
+  {
+    "topic": "hero:Thunderbelt",
+    "source": "heroes",
+    "text": "HERO Thunderbelt (context: gear). Stars: \u26053+ (can stop there if don't care for PvP). Improves significantly with more investment beyond \u26053. At just \u26053 clears entire Celestial Trials and decent chunk of other PvE content. Needs high-stars to justify its PvP usage. $ Paid"
+  },
+  {
+    "topic": "hero:Banner",
+    "source": "heroes",
+    "text": "HERO Banner (context: gear). Stars: \u26053 / \u26055 / \u26057 / \u26059. Banner \u26055 is the only relic that is currently locked behind money that is top tier, absolute priority when spending money, the rest can be gotten for free with the time. $ Paid"
+  },
+  {
+    "topic": "hero:Planar Gate",
+    "source": "heroes",
+    "text": "HERO Planar Gate (context: gear). Stars: \u26052 +. Not really a \"must\" anywhere yet, but might become relevant, as of right now, nice to have. $ Paid"
+  },
+  {
+    "topic": "hero:Kusanagi",
+    "source": "heroes",
+    "text": "HERO Kusanagi (context: gear). Stars: \u26052 / \u26056 / \u26058. Strong, cheap upgrade and top priority for paid relics. Only high spenders/whales should go beyond \u26052. Free"
+  },
+  {
+    "topic": "hero:Magatama",
+    "source": "heroes",
+    "text": "HERO Magatama (context: gear). Stars: \u26053 / \u26055 / \u26056 / \u26057 / \u26058 (PvP). Now that it\u2019s available in F2P chests, Kusanagi/Banner takes higher paid priority. Still worth spending on for whales due to strong scaling all the way to \u26058. Free"
+  },
+  {
+    "topic": "hero:Pharaoh\u2019s Sarcophagus",
+    "source": "heroes",
+    "text": "HERO Pharaoh\u2019s Sarcophagus (context: gear). Stars: \u26052 / \u26053 / \u26054. Strong relic, scales well with spending, and pairs well with Pandora/Eudora. Free"
+  },
+  {
+    "topic": "hero:Gleipnir",
+    "source": "heroes",
+    "text": "HERO Gleipnir (context: gear). Stars: \u26055 / \u26057. Recommended for higher-investment players. Enables R1 ultimate setups (cheese strategy). Free"
+  },
+  {
+    "topic": "hero:Soulbinding Lance",
+    "source": "heroes",
+    "text": "HERO Soulbinding Lance (context: gear). Stars: \u26053 / \u26055 / \u26057 / \u26059. Lower priority; can be cheaply upgraded via Advanced Relic Decree II or for free through rebate chests. Free"
+  },
+  {
+    "topic": "hero:Call of the Origin Sea",
+    "source": "heroes",
+    "text": "HERO Call of the Origin Sea (context: gear). Stars: \u26052 / \u26056 / \u26058. Requires the Divine Scepter for its full potential. $ Paid"
+  },
+  {
+    "topic": "hero:Nightstalker",
+    "source": "heroes",
+    "text": "HERO Nightstalker (context: gear). Stars: Don't get it. Absolutely does nothing without Lucifer. $ Paid"
+  },
+  {
+    "topic": "hero:Forbidden Chest",
+    "source": "heroes",
+    "text": "HERO Forbidden Chest (context: gear). Stars: \u26053 / \u26056 / \u26059. One of the best PvP relics, too cheesy and requires 9-stars. Free"
+  },
+  {
+    "topic": "hero:Python's Mirror",
+    "source": "heroes",
+    "text": "HERO Python's Mirror (context: gear). Stars: \u26055 +. A good relic for survival, can be played as Chrono as well. Free"
+  },
+  {
+    "topic": "hero:Knight\u2019s Edge",
+    "source": "heroes",
+    "text": "HERO Knight\u2019s Edge (context: gear). Stars: \u26051. Should already be obtained via beginner missions. Free"
+  },
+  {
+    "topic": "hero:Plague Bow",
+    "source": "heroes",
+    "text": "HERO Plague Bow (context: gear). Stars: \u26053. Useful for debuff-focused comps and one of the better Holy Shield providers. Free"
+  },
+  {
+    "topic": "hero:Hand of Tyr",
+    "source": "heroes",
+    "text": "HERO Hand of Tyr (context: gear). Stars: \u26051 / \u26053. Good long-term value, usable PVE but not as much as before. Free"
+  },
+  {
+    "topic": "hero:Famine Scales",
+    "source": "heroes",
+    "text": "HERO Famine Scales (context: gear). Stars: \u26051 / \u26052 / \u26055. Provides decent debuff removal as well as heal, used in Doom teams. Free"
+  },
+  {
+    "topic": "hero:Svalin\u2019s Shield",
+    "source": "heroes",
+    "text": "HERO Svalin\u2019s Shield (context: gear). Stars: \u26053. Solid defensive option. Free"
+  },
+  {
+    "topic": "hero:Death Scythe",
+    "source": "heroes",
+    "text": "HERO Death Scythe (context: gear). Stars: \u26053. Strong offensive relic. Free"
+  },
+  {
+    "topic": "hero:Laevateinn",
+    "source": "heroes",
+    "text": "HERO Laevateinn (context: gear). Stars: \u26059. Good early fight silence. Free"
+  },
+  {
+    "topic": "gear:High-value, up to $15",
+    "source": "gear",
+    "text": "High-value, up to $15: High-value, up to $15 Daily Login (199 Oaths) \u2014 consistent, prioritize Oath Scrolls over Mythic Stones. Mini Card / Monthly Blessed (499 Oaths) \u2014 best ongoing value for budget spenders, once a month. Rune Decree (1499 Oaths) \u2014 choose between 600 epic runes or 120 legendary runes; unlocks fairly early. Relic Summon Decree (1499 Oaths) \u2014 100 relic shards, once a month, skippable by mid-game."
+  },
+  {
+    "topic": "gear:Mid-tier, $20\u2013$30",
+    "source": "gear",
+    "text": "Mid-tier, $20\u2013$30: Mid-tier, $20\u2013$30 Weekly Decree (1499 Oaths) \u2014 worth it nearly every week for legendary runes. Mission Fund (2199 Oaths) \u2014 best diamond value, capped at 3 purchases. Palace Fund (1999 Oaths) \u2014 great for SMN II tickets, but only if you're spending $800+/month and rushing content. Diamond Decree (2499 Oaths) \u2014 solid diamond value, available monthly."
+  },
+  {
+    "topic": "gear:Higher-cost / optional, $30+",
+    "source": "gear",
+    "text": "Higher-cost / optional, $30+: Higher-cost / optional, $30+ Seasonal Eternal Decree (4999 Oaths) \u2014 built for whales and heavy spenders. Oracle Decree (4999 Oaths) \u2014 expensive but genuinely strong early\u2013mid game. Skin Decree (2499 Oaths) \u2014 resources + cosmetics, only if skins matter to you."
+  },
+  {
+    "topic": "gear:Situational",
+    "source": "gear",
+    "text": "Situational: Situational Fortune Tower (~1999 Oaths) \u2014 worth it near floor 3 for relics. Mystic Forge \"Hot Deals\" (~1499 Oaths) \u2014 only for genuinely excellent relics. Watch for limited event packs (Halloween, Lunar New Year) bundling Oath/Fate/Mystic Forge summons \u2014 these often beat standalone prices."
+  },
+  {
+    "topic": "gear:Arena Shop",
+    "source": "gear",
+    "text": "Arena Shop: Arena ShopGear only \u2014 it's a long grind. Grab 1 Oracle Decree weekly, dump the rest into gear: Weapon > Boots > Armor > Helmet (ATK matters more than DEF for PvE). Selling \"+\" weapons returns full value, so don't worry about skipping them."
+  },
+  {
+    "topic": "gear:Guild Shop",
+    "source": "gear",
+    "text": "Guild Shop: Guild ShopMax Seasonal Shards every season (it's free value). Spend extra blue currency on Audrey to 8\u2605, then Narissa to 12\u2605, then Atropos & Merlin to 8\u2605, continuing both to 12\u2605 afterward."
+  },
+  {
+    "topic": "gear:Relic Shop",
+    "source": "gear",
+    "text": "Relic Shop: Relic ShopBlades of Chaos is the top priority epic relic. The reliable survival combo is Healing Vase \u2192 Kamier's Lantern \u2192 Blades of Chaos for a round-1 Holy Shield."
+  },
+  {
+    "topic": "gear:Yggdrasil Shop",
+    "source": "gear",
+    "text": "Yggdrasil Shop: Yggdrasil ShopPrioritize Oracle Decree, Golden Ore, Refinement Ore. Hero-wise: Lamia to 7\u2605 (RO), Elowyn to 7\u2605, Talos to 8\u2605, Janna to 8\u2605; non-DD order is Emily > Dorabella > Persephone > Athena to 12\u2605."
+  },
+  {
+    "topic": "gear:Abyss Shop",
+    "source": "gear",
+    "text": "Abyss Shop: Abyss ShopEarly game: Oracles > Invokers > Summons. Hero priority: Astrid to 8\u2605, Althea to 8\u2605, Dullahan & Talanis to 8\u2605."
+  },
+  {
+    "topic": "gear:Rank & Skin Shop / Beyond Shop",
+    "source": "gear",
+    "text": "Rank & Skin Shop / Beyond Shop: Rank & Skin Shop / Beyond ShopGet Ophelia to 6\u2605 if you don't own her, then Legendary Relic Shards into Soulbinding Lance. Awaken Order Chests beat everything else in the shop. Be selective with skins \u2014 skip ones for rarely-used heroes or heroes whose power doesn't change with the skin."
+  },
+  {
+    "topic": "gear:Must Have (paid runes)",
+    "source": "gear",
+    "text": "Must Have (paid runes): Must Have (paid runes)Top priority \u2014 both the hero and the rune excel across multiple modes, giving the best return for currency spent."
+  },
+  {
+    "topic": "gear:Core Alternative",
+    "source": "gear",
+    "text": "Core Alternative: Core AlternativeStrong runes and heroes, just narrower in scope than the must-haves. This list is ordered \u2014 work top to bottom."
+  },
+  {
+    "topic": "gear:Strong Runes, PvP-Mostly",
+    "source": "gear",
+    "text": "Strong Runes, PvP-Mostly: Strong Runes, PvP-MostlyWorth building if PvP is your focus; lower value if you're primarily a PvE player."
+  },
+  {
+    "topic": "gear:Team / Meta Dependent",
+    "source": "gear",
+    "text": "Team / Meta Dependent: Team / Meta DependentToo niche or team-specific to be a default priority. Only build these if the current meta requires it or you have a specific team in mind."
+  },
+  {
+    "topic": "gear:Strong Hero, OK Runes",
+    "source": "gear",
+    "text": "Strong Hero, OK Runes: Strong Hero, OK RunesThe rune itself isn't broken \u2014 the hero is just so good and so commonly used that strengthening them is worth it anyway. Epic is fine; legendary isn't required."
+  },
+  {
+    "topic": "gear:Whale Territory",
+    "source": "gear",
+    "text": "Whale Territory: Whale TerritoryToo expensive for most players, but a legitimate investment for whales chasing PvP consistency by reducing RNG."
+  },
+  {
+    "topic": "gear:Right side",
+    "source": "gear",
+    "text": "Right side: Right side Position 3 \u2192 2/2/3 \u2014 enough for Rift Odyssey; Tombs may eventually want 5/5. Position 2 \u2192 1/2/2 \u2014 grants 2 Holy Shields per round, great survival. Position 5 \u2192 2/2/5 \u2014 only if your goal is PvP."
+  },
+  {
+    "topic": "gear:Left side",
+    "source": "gear",
+    "text": "Left side: Left side Position 5 \u2192 5/2/5 \u2014 key for Tombs/RO; always place your main DPS here (Pandora, Eudora). Position 1 \u2192 5/0/0 \u2014 pure energy focus, since HP doesn't matter for RO."
+  },
+  {
+    "topic": "tip",
+    "source": "callouts",
+    "text": "About this Codex. This is an unofficial, fan-made resource. All ratings and advice originate from the Omniheroes community spreadsheet maintained by Azu (Azuhilies) with help from TungDungiini and the wider Discord, reorganized here into a browsable site. Hero art, names, and game data belong to OmniDream Games. Ratings assume heroes are built to a \"usable\" level (generally 12\u2605 with at least epic exclusive runes) \u2014 treat tiers as a compass, not a law."
+  },
+  {
+    "topic": "tip",
+    "source": "callouts",
+    "text": "Selector Heroes - Don't waste Oracle's On Them"
+  },
+  {
+    "topic": "tip",
+    "source": "callouts",
+    "text": "Sacred Beasts (pets): Cerberus and Sin at 6\u2605 meaningfully improve your odds in Rift Odyssey's Extreme-100 stage and are worth diamonds even as F2P. Skip Clash Domain, Dragon War, and Primeval Realm/Tomb pets \u2014 they're niche, mode-specific, and at risk of being power-crept."
+  },
+  {
+    "topic": "tip",
+    "source": "callouts",
+    "text": "Common F2P mistakes to avoid: summoning outside a rebate event, splitting shards between two relics you can't fully build either of, buying skins for rarely-used heroes, and chasing a single 3\u2605 artifact instead of spreading Primeval Realm clears across more bosses for a higher Seasonal Artifact Level."
+  },
+  {
+    "topic": "tip",
+    "source": "callouts",
+    "text": "The bigger picture (Midgame \u2192 Endgame framework): get every hero to at least 8\u2605 before moving on \u2014 exceptions exist (Pandora, Lilith, Leviathan can skip ahead). Heroes split into three bands: Core Priority (PvP & PvE staples \u2014 stop at 9\u2605), Weaker but worth having (a comfortable middle ground at 10\u2605), and Niche / World Arena fillers (only worth pushing to 12\u2605 once everything above is handled). Ranking within each band runs highest-to-lowest priority."
+  },
+  {
+    "topic": "tip",
+    "source": "callouts",
+    "text": "Currency 101. This guide prices everything in Oath Crystals ($1 = 100 Oaths). Buy them through the official website rather than your app store \u2014 it avoids the platform tax and lets you pick the cheapest regional conversion rate (China/Indonesia rates can save up to $20 on a $100 purchase). After purchase, claim Oaths from in-game mail and exchange for the equivalent pack at no extra cost. If you're comfortable with it, AliPay unlocks the China rate; otherwise pick the closest supported region \u2014 you still get the 10% website bonus either way."
+  },
+  {
+    "topic": "tip",
+    "source": "callouts",
+    "text": "Spending is always optional here. Only spend what you're comfortable with, and remember \u2014 as the original guide puts it \u2014 life comes first, happy gaming."
+  },
+  {
+    "topic": "spending_week:1",
+    "source": "spending_weeks",
+    "text": "Week 1 spending plan: Best-deal currency reference: Oath Value \u00b7 Weekly total: $26 core / $134 with optional DayBest DealCostOptional Add-onDay 1Oath Scrolls (pop-up offer)$2Advancing Quest 5 ($5) Day 2Weekly Decree$3Advancing Quest 8 ($10) Day 3Oath Scrolls (pop-up offer)$2Advancing Quest 12 ($15) Day 4Weekly Decree 2$10Advancing Quest 15 ($20) Day 5Oath Scrolls (pop-up offer)$2Immortal Pack x10 ($15) Day 625 Relic Shards [S]$5Immortal Pack x15 ($25) Day 7Oath Scrolls$2Valk Gifts reward offers x15 ($18)"
+  },
+  {
+    "topic": "spending_week:2",
+    "source": "spending_weeks",
+    "text": "Week 2 spending plan: Best-deal currency reference: Mystic Forge Value \u00b7 Weekly total: $43 core / $91 with optional DayBest DealCostOptional Add-onDay 1Weekly Decree 1$3Mystic Forge x6 ($3) Day 2Weekly Decree 2$10Mystic Forge x8 ($5) Day 3Treasure Hunt Keys$10Mystic Forge x14 ($10) Day 4Treasure Hunt Keys$5Valk Gift Promo Pack ($20) Day 5Treasure Hunt Keys$5Optional \u2014 missing skin/Oaths Day 6Treasure Hunt Keys$5Valk Gift Promo Pack x8 ($10) Day 7Treasure Hunt Keys$5"
+  },
+  {
+    "topic": "spending_week:3",
+    "source": "spending_weeks",
+    "text": "Week 3 spending plan: Best-deal currency reference: Oath Value \u00b7 Weekly total: $24 core / $132 with optional DayBest DealCostOptional Add-onDay 1Oath Scrolls (pop-up offer)$2Advancing Quest 5 ($5) Day 2Weekly Decree 1$3Advancing Quest 8 ($10) Day 3Oath Scrolls (pop-up offer)$2Advancing Quest 12 ($15) Day 4Weekly Decree 2$10Advancing Quest 15 ($20) Day 5Oath Scrolls (pop-up offer)$2Immortal Pack x10 ($15) Day 6Oath Scrolls$5Immortal Pack x15 ($25) Day 7\u2014Valk Gifts x15 ($18)"
+  },
+  {
+    "topic": "spending_week:4",
+    "source": "spending_weeks",
+    "text": "Week 4 spending plan: Best-deal currency reference: Pet Scroll Value \u00b7 Weekly total: $41 core / $109 with optional DayBest DealCostOptional Add-onDay 1Weekly Decree 1$3Pet Scrolls x9 ($10) Day 2Weekly Decree 2$10Pet Scrolls x24 ($20) Day 3Pet Scrolls x8$3Pet Scrolls x24 ($20) Day 4Pet Scrolls x11$5 Day 5Pet Scrolls x16$10 Day 6Pet Scrolls x16$10Valk Gifts x22 ($18) Day 7\u2014"
+  },
+  {
+    "topic": "spending_week:5",
+    "source": "spending_weeks",
+    "text": "Week 5 spending plan: Best-deal currency reference: Oath Value \u00b7 Weekly total: $34 core / $117 with optional DayBest DealCostOptional Add-onDay 1Oath Scrolls (pop-up offer)$2Advancing Quest 5 ($5) Day 2Weekly Decree$3Advancing Quest 8 ($10) Day 3Oath Scrolls (pop-up offer)$2Advancing Quest 12 ($15) Day 4Weekly Decree 2$10Valk Gifts x15 ($18) Day 5Oath Scrolls (pop-up offer)$25000 Diamonds + 300 Terra Day 625 Relic Shards [S]$550 Relic Shards [S] ($10) Day 730 Relic Shards [S]$1045 Phoenix Shards ($20)"
+  },
+  {
+    "topic": "spending_week:6",
+    "source": "spending_weeks",
+    "text": "Week 6 spending plan: Best-deal currency reference: Fate Forge Value \u00b7 Weekly total: $23 core / $94 with optional DayBest DealCostOptional Add-onDay 1Weekly Decree 1$3Fate Forge x2 ($1) Day 2Weekly Decree 2$10Fate Forge x8 ($5) Day 3Treasure Hunt Keys$2Fate Forge x13 ($10) Day 4Treasure Hunt Keys$2Fate Forge x16 ($15) Day 5Treasure Hunt Keys$2Fate Forge x40 ($40) Day 6Treasure Hunt Keys$2Optional \u2014 missing skin/Oath Summons Day 7Treasure Hunt Keys$2"
+  },
+  {
+    "topic": "spending_week:7",
+    "source": "spending_weeks",
+    "text": "Week 7 spending plan: Best-deal currency reference: Oath Value \u00b7 Weekly total: $24 core / $82 with optional DayBest DealCostOptional Add-onDay 1Oath Scrolls (pop-up offer)$2 Day 2Weekly Decree 1$3Immortal Pack x10 ($15) Day 3Oath Scrolls (pop-up offer)$2Immortal Pack x15 ($25) Day 4Weekly Decree 2$10Valk Gifts x15 ($18) Day 5Oath Scrolls (pop-up offer)$2 Day 6Oath Scrolls$5 Day 7\u2014"
+  },
+  {
+    "topic": "spending_week:8",
+    "source": "spending_weeks",
+    "text": "Week 8 spending plan: Best-deal currency reference: Pet Scroll Value \u00b7 Weekly total: $41 core / $109 with optional DayBest DealCostOptional Add-onDay 1Weekly Decree 1$3Pet Scrolls x9 ($10) Day 2Weekly Decree 2$10Pet Scrolls x24 ($20) Day 3Pet Scrolls x8$3Pet Scrolls x24 ($20) Day 4Pet Scrolls x11$5 Day 5Pet Scrolls x16$10 Day 6Pet Scrolls x16$10Valk Gifts x22 ($18) Day 7\u2014"
+  }
+]

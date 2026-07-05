@@ -1,0 +1,230 @@
+[
+  {
+    "q": "I just started yesterday. What are the first 3 things I should do?",
+    "n_passages": 8,
+    "top_topics": [
+      "home",
+      "beginner",
+      "beginner_roadmap",
+      "endgame",
+      "beginner"
+    ],
+    "answer": "Welcome, Guardian, to the grand tapestry of Omniheroes. You seek the first threads to pull, and I, Lucifin, have observed many journeys from their genesis. Here are your initial three directives:\n\n*   **Push the Campaign:** Your primary focus must be the main storyline. Campaign progress unlocks nearly all other features and rewards. Do not become sidetracked by other content until you encounter a natural barrier in your campaign progression.\n*   **Set up Bounties:** Once you've reached the city, navigate to the Missions tab and begin activating Bounties. Your goal should be to raise your Bounty level to `7` using your first `2000` mission points. After that, prioritize Diamonds and Legendary shard tasks.\n*   **Build Your Early Team:** For the first couple of weeks, a strong core team will carry you. The standard path is a Valiantor team with **Diana** and **Jerald** as your primary damage dealers. Place **Jerald** in slot `4` to maximize his ability's impact. Augment them with two more Valiantors, typically **Atropos** and either **Ashlyn** or **Themis**, alongside a powerful PDMG hero you've summoned. Alternatively, if fate has blessed you with **Lancelot**, **Emily**, and **Bastett**, a Mystifier team with four Mystifiers and **Atropos** is equally potent and easier to manage.\n\nRemember, every step forward in the campaign strengthens your foundation for what lies ahead. \u2694\nDo you wish to delve deeper into the nuances of early team compositions?"
+  },
+  {
+    "q": "Which selector heroes should I pick on day 7, 14, and 21?",
+    "n_passages": 8,
+    "top_topics": [
+      "beginner_roadmap",
+      "beginner",
+      "hero:Elowyn",
+      "beginner",
+      "meta"
+    ],
+    "answer": "Ah, Guardian, a wise question. The path you carve in these early days sets the very foundation of your power. Let us consult the Codex on these vital selector hero picks.\n\nFor your early journey:\n\n*   **Day 7:** You should pick **Elmer**. The Codex states he is \"paired with a Goddess ticket copy for a free 7\u2605,\" making him \"great for Rift Odyssey\" and \"a staple in RO for survival.\"\n*   **Day 14:** Your choice depends on your current roster. The Codex advises **Elowyn**, or **Karnak** if you \"already run Elisha/Bai\". **Elowyn** is particularly strong \"if your RO season favors Lamia,\" and is noted for her \"multiple actions\" in Rift Odyssey.\n*   **Day 21:** The Codex clearly points to **Astrid**. She is \"strongest at 6\u2605\" and \"enables the Astrid\u2013Seraphina\u2013Atropos speed combo,\" a formidable strategy.\n\nRemember, Guardian, these heroes are best obtained through your selector cards. The Codex warns against \"waste[ing] Oracle's On Them\" (meaning selector heroes).\n\nMay your early picks forge a path of victory. What other stepping stones on your journey require my guidance? \u2694"
+  },
+  {
+    "q": "What's the standard early Valiantor team?",
+    "n_passages": 8,
+    "top_topics": [
+      "beginner_roadmap",
+      "beginner",
+      "gear:Team / Meta Dependent",
+      "f2p",
+      "hero:Aphrodite"
+    ],
+    "answer": "Ah, Guardian. A wise question, for a strong foundation is key to crushing challenges. \u2694\n\nThe Codex illuminates the standard early Valiantor team composition:\n\n*   **Jerald** (placed in slot 4 to maximize his ability's reach across all five enemies).\n*   **Diana** (as a primary carry).\n*   Two additional **Valiantors**, typically chosen from **Atropos**, **Ashlyn**, or **Themis**.\n*   One powerful Physical Damage (PDMG) dealer acquired from your summons.\n\nThis setup is known to carry you effectively through approximately the first 14 days of your journey. \ud83d\udcdc\n\nWhat other compositions pique your interest, Guardian? Perhaps the swift Mystifiers?"
+  },
+  {
+    "q": "As F2P, what's the one summon rule I should never break?",
+    "n_passages": 8,
+    "top_topics": [
+      "f2p",
+      "beginner_roadmap",
+      "home",
+      "beginner",
+      "f2p"
+    ],
+    "answer": "Ah, Guardian. A crucial question, indeed, for those who tread the path of the free-to-play.\n\nThe single, unyielding summon rule you must never break, as etched in the Codex for F2P players, is this:\n\n> \"Never spend Diamonds or real money on a summon banner outside of a rebate event.\" \ud83d\udcdc\n\nThe Codex emphasizes that every rebate (Oracle, Synergy, Advanced, Relic) \"has a pity system that carries currency value far better than ad-hoc pulls.\" Ignoring this risks squandering precious resources.\n\nKnow this rule, and let it guide your every summon. \ud83d\udc09"
+  },
+  {
+    "q": "Should I bother with Mystic Forge as F2P?",
+    "n_passages": 8,
+    "top_topics": [
+      "f2p",
+      "f2p",
+      "gear:Situational",
+      "spender",
+      "spending_week:2"
+    ],
+    "answer": "Ah, Guardian, a wise question, for the path of a free-to-play Omnihero is one of careful resource management. \ud83d\udc09\n\nFrom the Codex, it is clear:\n\n**Mystic Forge for F2P: Mostly Skip It.**\n> As F2P, skip Mystic Forge by default \u2014 a 1\u2605 relic from this event rarely beats older 100-energy relics, and with Forbidden Chests now in the Invoker (Relic) event, you save roughly 24,500 diamonds a season by passing. Only chase it if the community widely agrees a new relic is genuinely game-changing even at 1\u2605.\n\nThe Codex also notes that \"Mystic Forge 'Hot Deals' (~1499 Oaths) \u2014 only for genuinely excellent relics\" for those with some oaths to spare. However, for a truly F2P Guardian, the guidance is to generally avoid it. You are far better served by focusing on rebate events.\n\nDoes this illuminate your path regarding the Forge, Guardian? \u2694"
+  },
+  {
+    "q": "How do I use the Synergy Archive to farm 200K points cheaply?",
+    "n_passages": 8,
+    "top_topics": [
+      "beginner_roadmap",
+      "beginner",
+      "synergy",
+      "synergy",
+      "beginner_roadmap"
+    ],
+    "answer": "Ah, Guardian, a wise question! To navigate the Valkyrie Synergy Archive efficiently is to understand the flow of power without wasteful excess. I have watched many heroes rise by mastering this very challenge.\n\nHere is the strategy to reach 200K points in the Valkyrie Synergy Archive as a Free-to-Play path:\n\n*   **Acquire Flashback Watches:** First, journey to the Merchant Guild market. Purchase and maximize your inventory of **Flashback Watches**. These cost `500` diamonds each, and you will want at least `3+` of them.\n*   **Upgrade Fodder Heroes:** Select suitable fodder heroes. The Codex recommends **Bjorn, Jerald, Yasuke** from the Empire faction, or **Bojji, Diana, Stannard** from Woodland. Avoid Eclipse heroes for this purpose. Upgrade these chosen heroes one by one, focusing on reaching `9\u2605` for each.\n*   **Activate Archive Power:** Once a hero reaches `9\u2605`, their Archive Power will activate, granting points towards your `200K` goal.\n*   **Reset with Flashback Watch:** After activating the power, use a **Flashback Watch** to roll the hero back to `5\u2605`. This consumes the watch but resets the hero's star level.\n*   **Repeat the Cycle:** You can then use this same fodder hero (now at `5\u2605`) to repeat the process, upgrading them back to `9\u2605` and activating their Archive Power again.\n\nThis method allows a small pool of fodder heroes to generate points indefinitely, efficiently reaching your `200K` target for the Synergy Archive. \ud83d\udcdc\n\nDo you wish to know more about F2P strategies, Omniguardian? \ud83d\udc8e"
+  },
+  {
+    "q": "Tell me about Pandora. Is she worth building early?",
+    "n_passages": 8,
+    "top_topics": [
+      "gear:Strong Runes, PvP-Mostly",
+      "home",
+      "hero:Pandora",
+      "hero:Pandora",
+      "tip"
+    ],
+    "answer": "Ah, Guardian. A question about **Pandora**, the Whisperer of Worlds. A wise inquiry indeed, as her power is undeniable when wielded correctly.\n\nTo answer your question directly: yes, **Pandora** is most certainly worth building early. The Codex reveals:\n\n*   **Pandora** possesses \"insane scaling even at low star level (7\u2605), and becomes significantly stronger at 8/9/10\u2605, especially with exclusive runes.\" \ud83d\udcdc\n*   She is hailed as the \"Best Single-Target DPS\" for early-game Guardians. \u2694\ufe0f\n*   Specifically, the Codex advises that **Pandora** is an exception to the rule of getting all heroes to 8\u2605, indicating she \"can skip ahead.\" \u2b50\n\nThis means that even as a New Guardian, investing in **Pandora** will yield strong returns quickly. Seek to raise her to at least 7\u2605, with an ideal target of 9\u2605 for significant power surges.\n\nDo you wish to delve into specific rune recommendations for **Pandora**, Guardian? \ud83d\udc09"
+  },
+  {
+    "q": "Compare Elisha and Arcane Dorabella for a new account.",
+    "n_passages": 8,
+    "top_topics": [
+      "hero:Arcane Dorabella",
+      "hero:Arc. Dorabella",
+      "hero:Elisha",
+      "beginner",
+      "hero:Elisha"
+    ],
+    "answer": "Greetings, Omniguardian. You seek wisdom on two potent heroines for your nascent journey. Let us delve into the Codex. \ud83d\udcdc\n\n**Elisha**\n\n*   At 6-stars, **Elisha** provides strong team-wide buffs. She is a content-clearing machine.\n*   Upon reaching 7-stars, she evolves into a carry unit, though the Codex notes she is \"weaker than Pandora\" in this role.\n*   The Codex explicitly states that if you begin with **Elisha**, she must be the first to reach 7-stars because a 6-star **Arcane Dorabella** is not sufficient.\n\n**Arcane Dorabella**\n\n*   For new accounts, **Arcane Dorabella** requires at least 7-stars to be considered \"top tier.\"\n*   The Codex advises acquiring her only after you have achieved specific star levels for other key heroes: either **Tsuki** at 7-stars and **Elisha** at 6-stars, or **Jorm** at 7-stars and **Elisha** at 6-stars.\n\n**Comparison**\n\nThe Codex suggests that for a new account, **Elisha** offers earlier utility, providing strong buffs at 6-stars and becoming a carry at 7-stars. **Arcane Dorabella**, while exceptionally powerful later, requires more foundational heroes to be established first before she truly shines. Thus, **Elisha** appears to be the more immediate impact hero for a fledgling account.\n\nDo you wish to know more about the progression path for **Elisha** to her ideal state? \u2694"
+  },
+  {
+    "q": "Is Mulan still worth it in the current meta?",
+    "n_passages": 8,
+    "top_topics": [
+      "gear:Team / Meta Dependent",
+      "gear",
+      "hero:Mulan",
+      "gear",
+      "hero:Magatama"
+    ],
+    "answer": "Ah, a query about **Mulan**, Guardian. A name from yesteryear. \ud83d\udcdc\n\nAccording to the Codex:\n*   **Mulan** is considered \"Strong but out-dated.\"\n*   She is \"No longer needed due to Power Creep & Burn not mattering much in PvE.\"\n*   The Codex suggests \"there's better options\" available now.\n\nHer recommended stars are Minimum 7\u2605, Ideal 8\u2605, sourced from the Yggdrasil Shop or a Hell 100 Selector if needed.\n\nEssentially, while she once held her own, the tides of power have shifted, making her less relevant in the current landscape. \u2694\n\nDo you seek counsel on heroes who *do* thrive in the present meta, Guardian? \ud83d\udc09"
+  },
+  {
+    "q": "What star level does Aphrodite really need to shine?",
+    "n_passages": 8,
+    "top_topics": [
+      "hero:Pandora",
+      "hero:Aphrodite",
+      "beginner_roadmap",
+      "beginner",
+      "beginner"
+    ],
+    "answer": "Ah, Omniguardian. Aphrodite, the PvP Queen, is a formidable hero indeed.\n\nFor **Aphrodite** to truly shine, she needs a minimum of `7\u2605` to unlock her potent Phantom Illusion effect, which makes her viable in both PvP and PvE. However, her ideal form is at `8\u2605` to fully leverage Monarch synergy.\n\nDo you wish to know how she fares against other heroes from the Merit Shop? \u2694"
+  },
+  {
+    "q": "Give me the F2P relic priority order.",
+    "n_passages": 8,
+    "top_topics": [
+      "f2p",
+      "f2p",
+      "gear:Relic Shop",
+      "f2p",
+      "f2p"
+    ],
+    "answer": "Ah, Guardian, a wise question. The path to power for a free-to-play champion is paved with shrewd choices regarding relics. I have witnessed countless heroes rise by adhering to this order. \ud83d\udc09\n\nFor the truly free-to-play, your focus must be on relics obtainable through rebate chests. Never fragment your efforts by pursuing multiple relics simultaneously; concentrate your shards to empower one at a time. \ud83d\udcdc\n\nHere is the strategic priority for F2P-accessible relics:\n\n*   **Magatama** \u26053 / \u26055 / \u26056 / \u26057 / \u26058: This is your paramount priority. \n*   **Soulbinding Lance** \u26053 (then gradually to \u26055\u20137): This relic offers comparable early-game value to Magatama, especially against action-related boss types in Rift Odyssey, and should be upgraded over time.\n*   **Cosmic Mirror** \u26052+: A strong contender equally valuable in both PvE and PvP.\n*   **Forbidden Chest** \u26053: An excellent choice for both PvP and as a secondary team relic in PvE. Its multi-cast ability allows for double Holy Shields from the Swords.\n*   **Sarcophagus** \u26052 / \u26053: A formidable booster for ultimate casters (such as **Pandora**, **Arc. Dora**, **Eudora**) in PvP.\n*   **Ocean's Maw** \u26052+: Essential for relic crusades and offers reasonable utility in PvP.\n*   **Divine Scepter** \u26052 up to \u26057: One of the finest choices for crowd control.\n*   **Dragonblood Roar** \u26052: A niche pick for PvP with synergy potential.\n*   **Frostclaw** \u26053: A good relic, recommended up to \u26054, primarily for synergy.\n*   **Ra\u2019s Barque** \u26053: Provides a decent HP boost to the team but is of lower investment priority and can be skipped if resources are tight.\n\nRemember, Guardian, patience is a virtue, and focused effort yields the greatest rewards. \u2694\n\nDo you seek knowledge on the optimal F2P diamond spending strategy as well? Just ask. \ud83d\udc8e"
+  },
+  {
+    "q": "What relic should I chase first in the Relic Shop?",
+    "n_passages": 8,
+    "top_topics": [
+      "gear:Relic Shop",
+      "f2p",
+      "gear:Rank & Skin Shop / Beyond Shop",
+      "f2p",
+      "gear"
+    ],
+    "answer": "Ah, Omniguardian, a wise question regarding the bedrock of your power.\n\nFor the Relic Shop, your first priority must be **Blades of Chaos**. It is explicitly stated as the top epic relic from this vendor.\n\nA reliable survival combination for a round-1 Holy Shield involves the **Healing Vase** followed by **Kamier's Lantern**, and then **Blades of Chaos**. \ud83d\udcdc\n\nDo you seek knowledge on other specific shop priorities, Guardian? \u2694"
+  },
+  {
+    "q": "I want to spend around $30/week. What are the best-value packs?",
+    "n_passages": 8,
+    "top_topics": [
+      "gear:Mid-tier, $20\u2013$30",
+      "spender",
+      "spending_week:7",
+      "spender",
+      "spending_week:4"
+    ],
+    "answer": "Ah, Omniguardian, a wise query regarding the judicious application of resources. To maximize your weekly gains within that range, we must choose with precision.\n\nFor a weekly outlay of around $30, the **Weekly Decree** is paramount. It appears consistently across the weekly spending plans, often with multiple instances. The Codex states a single **Weekly Decree** (1499 Oaths) is \"worth it nearly every week for legendary runes.\"\n\nLet us look at specific weekly spending plans to guide your choice, though they often include more than just this decree:\n\n*   **Week 7:** Core spending is $24. This includes two instances of the **Weekly Decree**.\n    *   Day 2: **Weekly Decree 1** ($3)\n    *   Day 4: **Weekly Decree 2** ($10)\n    This leaves room for a few additional Oath Scrolls pop-up offers to reach closer to $30.\n\n*   **Weeks 4 & 8:** The core spending is $41, primarily focused on Pet Scrolls and two **Weekly Decrees**.\n    *   Day 1: **Weekly Decree 1** ($3)\n    *   Day 2: **Weekly Decree 2** ($10)\n    This suggests a strong emphasis on these decrees, even though the total core for these weeks exceeds your target.\n\nThe Codex also mentions the **Mission Fund** (2199 Oaths) as having the \"best diamond value,\" capped at 3 purchases. At around $20-$30, this is an excellent choice if you have not yet reached its purchase limit.\n\nFor consistent, high-value choices, prioritize these:\n*   **Weekly Decree**: Essential for legendary runes, appears frequently in weekly plans.\n*   **Mission Fund**: If available, offers exceptional diamond value, though it is a one-time purchase up to three times.\n\nKeep an eye on the specific week's rotation as outlined in the Codex, as the optimal secondary purchases can shift. \ud83d\udcdc\n\nDo you wish to inspect the exact contents of the Weekly Decree, Guardian? \u2694"
+  },
+  {
+    "q": "Explain the Oath Recall for a whale account.",
+    "n_passages": 8,
+    "top_topics": [
+      "gear:Whale Territory",
+      "endgame",
+      "endgame",
+      "hero:Fenrir",
+      "spender"
+    ],
+    "answer": "Ah, Guardian, you seek to understand the intricate dance of the Oath Recall for those who navigate the deeper currents of Omniheroes. A wise query, for even the mightiest whales benefit from strategic foresight. \ud83d\udc09\n\nFor a whale account, the Oath Recall presents specific opportunities, particularly for acquiring certain powerful heroes:\n\n**Cleopatra Acquisition**\n> > \"Cleopatra is best acquired through the 4th Oath Recall each season rather than direct Fate focus \u2014 you'll earn roughly 300K diamonds per season (100K allocated to Fate), and Fate occurs once per normal season (twice during CNY/Anniversary/Christmas events).\"\n\nThis suggests that for whales, the 4th Oath Recall is the preferred method for obtaining **Cleopatra**, rather than dedicating resources to her in Fate.\n\n**Other Notable Oath Recall Heroes**\nFrom the endgame strategies, several heroes are explicitly mentioned with \"Oath Recall\" as a primary acquisition or upgrade path, even for high-spending accounts:\n\n*   **Izanami**: Is acquired through Oath Recall as a \"slightly 'worse' **Elisha**.\" \u2b50\n*   **Ying Zheng**: Is found via the 4th Oath Recall. She is particularly useful once you \"enter the PVP competitive zone\" and serves as an \"Avenger filler hero that is often crucial for the battle win/loss.\"\n*   **Eudora**: Is available through the 4th Oath Recall, though she is \"Outdated & replaced by **Arc. Dorabella**.\" She still holds value as \"a good hero for 2nd Ethereals,\" but requires Legendary Exclusive Runes and a skin for PvP viability.\n*   **Asmodeus**: Is acquired through Oath Recall. He is noted as \"A better **Gaia** starting at 8-stars, and a far better **Gaia** at 10-stars and above, especially with exclusive runes.\"\n\nFor whales, these heroes from the Oath Recall can bolster specific team compositions and competitive endeavors. Remember, even with abundant resources, strategic allocation is key. \ud83d\udc8e\n\nDo you wish to delve deeper into the seasonal diamond earnings for such an account? \u2694"
+  },
+  {
+    "q": "What team should I use for Celestial Trials?",
+    "n_passages": 8,
+    "top_topics": [
+      "hero:Event Start Jorm",
+      "synergy",
+      "gear",
+      "hero:Thunderbelt",
+      "gear:Team / Meta Dependent"
+    ],
+    "answer": "Ah, Omniguardian, a wise question for those who seek to climb the Celestial Trials. This path demands a focused approach.\n\nFor Celestial Trials, the Codex offers a reliable team composition to help you reach level 71:\n\n*   **Dahlia**\n*   **Atropos**\n*   **Elisha**\n*   **Mulan**\n*   **Gaia**\n\nThis team, with **Elisha** starting strong at 6\u2605, should ease your progression. Remember, the true strength of a Celestial lies in their ability to purify enemy buffs and remove debuffs from allies, a game-changing synergy.\n\nPushing with strong all-rounders like **Elisha** (who can also be a viable starter if you missed an event selector), **Pandora**, **Victoria**, **Hela**, **Hades**, and **Gaia** can prove useful across various game modes, including the Lost City.\n\nMay your ascent be swift, Guardian. \u2694\ufe0f"
+  },
+  {
+    "q": "How do I clear Dungeon Maniac?",
+    "n_passages": 8,
+    "top_topics": [
+      "beginner_roadmap",
+      "beginner",
+      "hero:Dahlia",
+      "hero:Gaia",
+      "beginner_roadmap"
+    ],
+    "answer": "Greetings, Guardian. To conquer Dungeon Maniac, the path is clear.\n\nThe Codex indicates a powerful core and supporting units for this challenge:\n\n*   Your primary hero for Dungeon Maniac should be **Leviathan** at `7\u2605`, though `9\u2605` makes the path smoother.\n*   Support **Leviathan** with two counters, such as **Macaria** and **Leandra**.\n\nThis combination has been proven to clear Dungeon Maniac with efficacy. \u2694\ufe0f\n\nDo you wish to delve into the ideal star levels for **Leviathan** or perhaps inquire about other game modes? \ud83d\udcdc"
+  },
+  {
+    "q": "What does 'Sanctuary of Eve' actually do?",
+    "n_passages": 8,
+    "top_topics": [
+      "beginner_roadmap",
+      "beginner",
+      "hero:Eve",
+      "meta",
+      "beginner_roadmap"
+    ],
+    "answer": "Ah, Omniguardian, a foundational query! The **Sanctuary of Eve** is a vital system you'll interact with frequently.\n\nIn essence, the Sanctuary of Eve streamlines your hero progression. It allows your top 5 heroes to share their level, gear, and refinement progress. This means you only need to invest resources into leveling these five, and any other hero placed into the Sanctuary will match their progress. When utilizing this system, always prioritize weapon upgrades for your core five. \ud83d\udcdc\n\nDo you seek counsel on optimizing your top 5 for the Sanctuary, Guardian? \u2694"
+  },
+  {
+    "q": "Why do people say speed decides turn order?",
+    "n_passages": 8,
+    "top_topics": [
+      "beginner_roadmap",
+      "beginner",
+      "beginner_roadmap",
+      "f2p",
+      "hero:Gaia"
+    ],
+    "answer": "Ah, Guardian, a keen observation on the rhythm of battle. The flow of combat truly hinges on swiftness.\n\n**Speed directly dictates turn order** in Omniheroes. This fundamental principle is woven into the very fabric of engagement.\n\n> Omniheroes barely uses true \"roles\" \u2014 it's really just supports and DPS, and speed decides turn order (skins boost speed, and effects like Gaia's passive or Astrid's double-ultimate can flip a fight).\n\nObserve how even **Gaia**, at 7\u2605, provides a significant speed advantage, primarily impacting PvP strategy, as noted in her hero profile. Furthermore, the early game roadmap highlights specific heroes like **Astrid** and **Seraphina** because they enable potent speed combos, particularly when paired with **Atropos**.\n\nIt is through superior speed that you can initiate your attacks first, apply crucial buffs, or disrupt enemy formations before they can fully react. \u2694\n\nDo you seek counsel on how to best harness this speed with specific heroes, Guardian? \ud83d\udc09"
+  },
+  {
+    "q": "When does the next Halloween event start?",
+    "n_passages": 8,
+    "top_topics": [
+      "hero:Event Start Tsuki",
+      "hero:Event Start Jorm",
+      "beginner",
+      "gear:Situational",
+      "hero:Elisha"
+    ],
+    "answer": "Ah, Omniguardian, a pertinent query about the turning of seasons.\n\nMy ancient memories, chronicled within the Codex, speak of limited event packs. However, while it mentions \"limited event packs (Halloween, Lunar New Year)\" in the context of gear acquisition, the Codex does not specify the start dates for these events. \ud83d\udcdc\n\nFor live event schedules, your best path is to consult the most current version of the Codex available at [https://omniheroes.netlify.app/](https://omniheroes.netlify.app/). I regret I cannot provide a date from my current scrolls.\n\nIs there another aspect of event strategies, perhaps regarding F2P approaches to such events, that my memory serves better? \ud83d\udc09"
+  }
+]

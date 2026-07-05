@@ -1,0 +1,74 @@
+[
+  {
+    "title": "High-value, up to $15",
+    "text": "High-value, up to $15 Daily Login (199 Oaths) \u2014 consistent, prioritize Oath Scrolls over Mythic Stones. Mini Card / Monthly Blessed (499 Oaths) \u2014 best ongoing value for budget spenders, once a month. Rune Decree (1499 Oaths) \u2014 choose between 600 epic runes or 120 legendary runes; unlocks fairly early. Relic Summon Decree (1499 Oaths) \u2014 100 relic shards, once a month, skippable by mid-game."
+  },
+  {
+    "title": "Mid-tier, $20\u2013$30",
+    "text": "Mid-tier, $20\u2013$30 Weekly Decree (1499 Oaths) \u2014 worth it nearly every week for legendary runes. Mission Fund (2199 Oaths) \u2014 best diamond value, capped at 3 purchases. Palace Fund (1999 Oaths) \u2014 great for SMN II tickets, but only if you're spending $800+/month and rushing content. Diamond Decree (2499 Oaths) \u2014 solid diamond value, available monthly."
+  },
+  {
+    "title": "Higher-cost / optional, $30+",
+    "text": "Higher-cost / optional, $30+ Seasonal Eternal Decree (4999 Oaths) \u2014 built for whales and heavy spenders. Oracle Decree (4999 Oaths) \u2014 expensive but genuinely strong early\u2013mid game. Skin Decree (2499 Oaths) \u2014 resources + cosmetics, only if skins matter to you."
+  },
+  {
+    "title": "Situational",
+    "text": "Situational Fortune Tower (~1999 Oaths) \u2014 worth it near floor 3 for relics. Mystic Forge \"Hot Deals\" (~1499 Oaths) \u2014 only for genuinely excellent relics. Watch for limited event packs (Halloween, Lunar New Year) bundling Oath/Fate/Mystic Forge summons \u2014 these often beat standalone prices."
+  },
+  {
+    "title": "Arena Shop",
+    "text": "Arena ShopGear only \u2014 it's a long grind. Grab 1 Oracle Decree weekly, dump the rest into gear: Weapon > Boots > Armor > Helmet (ATK matters more than DEF for PvE). Selling \"+\" weapons returns full value, so don't worry about skipping them."
+  },
+  {
+    "title": "Guild Shop",
+    "text": "Guild ShopMax Seasonal Shards every season (it's free value). Spend extra blue currency on Audrey to 8\u2605, then Narissa to 12\u2605, then Atropos & Merlin to 8\u2605, continuing both to 12\u2605 afterward."
+  },
+  {
+    "title": "Relic Shop",
+    "text": "Relic ShopBlades of Chaos is the top priority epic relic. The reliable survival combo is Healing Vase \u2192 Kamier's Lantern \u2192 Blades of Chaos for a round-1 Holy Shield."
+  },
+  {
+    "title": "Yggdrasil Shop",
+    "text": "Yggdrasil ShopPrioritize Oracle Decree, Golden Ore, Refinement Ore. Hero-wise: Lamia to 7\u2605 (RO), Elowyn to 7\u2605, Talos to 8\u2605, Janna to 8\u2605; non-DD order is Emily > Dorabella > Persephone > Athena to 12\u2605."
+  },
+  {
+    "title": "Abyss Shop",
+    "text": "Abyss ShopEarly game: Oracles > Invokers > Summons. Hero priority: Astrid to 8\u2605, Althea to 8\u2605, Dullahan & Talanis to 8\u2605."
+  },
+  {
+    "title": "Rank & Skin Shop / Beyond Shop",
+    "text": "Rank & Skin Shop / Beyond ShopGet Ophelia to 6\u2605 if you don't own her, then Legendary Relic Shards into Soulbinding Lance. Awaken Order Chests beat everything else in the shop. Be selective with skins \u2014 skip ones for rarely-used heroes or heroes whose power doesn't change with the skin."
+  },
+  {
+    "title": "Must Have (paid runes)",
+    "text": "Must Have (paid runes)Top priority \u2014 both the hero and the rune excel across multiple modes, giving the best return for currency spent."
+  },
+  {
+    "title": "Core Alternative",
+    "text": "Core AlternativeStrong runes and heroes, just narrower in scope than the must-haves. This list is ordered \u2014 work top to bottom."
+  },
+  {
+    "title": "Strong Runes, PvP-Mostly",
+    "text": "Strong Runes, PvP-MostlyWorth building if PvP is your focus; lower value if you're primarily a PvE player."
+  },
+  {
+    "title": "Team / Meta Dependent",
+    "text": "Team / Meta DependentToo niche or team-specific to be a default priority. Only build these if the current meta requires it or you have a specific team in mind."
+  },
+  {
+    "title": "Strong Hero, OK Runes",
+    "text": "Strong Hero, OK RunesThe rune itself isn't broken \u2014 the hero is just so good and so commonly used that strengthening them is worth it anyway. Epic is fine; legendary isn't required."
+  },
+  {
+    "title": "Whale Territory",
+    "text": "Whale TerritoryToo expensive for most players, but a legitimate investment for whales chasing PvP consistency by reducing RNG."
+  },
+  {
+    "title": "Right side",
+    "text": "Right side Position 3 \u2192 2/2/3 \u2014 enough for Rift Odyssey; Tombs may eventually want 5/5. Position 2 \u2192 1/2/2 \u2014 grants 2 Holy Shields per round, great survival. Position 5 \u2192 2/2/5 \u2014 only if your goal is PvP."
+  },
+  {
+    "title": "Left side",
+    "text": "Left side Position 5 \u2192 5/2/5 \u2014 key for Tombs/RO; always place your main DPS here (Pandora, Eudora). Position 1 \u2192 5/0/0 \u2014 pure energy focus, since HP doesn't matter for RO."
+  }
+]

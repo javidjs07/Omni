@@ -1,0 +1,29 @@
+{
+  "game": "Omniheroes",
+  "developer": "OmniDream Games",
+  "sources": {
+    "codex_site": "https://omniheroes.netlify.app/",
+    "community_maintainers": [
+      "Azu (Azuhilies)",
+      "TungDungiini"
+    ]
+  },
+  "stats": {
+    "heroes_rated": 113,
+    "relics_rated": 49,
+    "synergies": 18,
+    "effects": 59
+  },
+  "key_terms": {
+    "Guardian": "player nickname (also 'Omniguardian')",
+    "Oracle": "premium hero summoning currency",
+    "Rebate": "summon event with pity/refund system - the ONLY time F2P should pull",
+    "Synergy": "team-wide passive activated by faction/tag combos",
+    "RO / Rift Odyssey": "core PvE mode unlocked day 14",
+    "Sanctuary of Eve": "shared level/gear/refinement system for top 5 heroes",
+    "Talents": "hero passive tree; only activate synergy at 7*+",
+    "SMN II": "Advanced Summon II - main non-royal hero pool",
+    "Oaths": "premium currency; $1 = 100 Oaths",
+    "F2P / Whale / Dolphin": "spending tiers: free / heavy spender / moderate spender"
+  }
+}

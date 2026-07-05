@@ -1,0 +1,566 @@
+[
+  {
+    "name": "Event Start Tsuki",
+    "context": "beginner",
+    "stars": "Min 7\u2605 \u2192 Ideal 7\u2605",
+    "notes": "Source: Oracle Shop Event CardCheap & effective early game with filler and easy-to-get Mystifiers [Dullahan, Bastet, Emily..] Best beginner's start if starting with the event selector which has her, purchase the 2nd copy for Oracle's and snowball to infinity."
+  },
+  {
+    "name": "Event Start Jorm",
+    "context": "beginner",
+    "stars": "Min 7\u2605 \u2192 Ideal 9\u2605",
+    "notes": "Source: Oracle Shop Event CardIf you decide to not go for Tsuki 7 with the Event selector card, you can go for Jorm, Jorm will struggle more in the Palace of Penrose rush, but should give better results in the Celestial Trials rush Requires more thinking, but results in better game start than Jorm (weak in PvP)"
+  },
+  {
+    "name": "Elisha",
+    "context": "beginner",
+    "stars": "Min 6\u2605 \u2192 Ideal 8\u2605",
+    "notes": "Source: If you did not start during Event DD Selector, start with a 6-star Elisha from the Oracle Shop.A content-clearing machine; effective at 6* If starting with Elisha, she must be first to 7-stars because a 6-stars A. Dorabella doesn't cut it. 6\u2605 \u2013 Provides strong teamwide buffs. 7\u2605 \u2013 Becomes a carry unit (weaker than Pandora)."
+  },
+  {
+    "name": "Arc. Dorabella",
+    "context": "beginner",
+    "stars": "Min 7\u2605 \u2192 Ideal 9\u2605",
+    "notes": "Source: Oracle ShopDoes require 7-stars to be top tier, so only get her once you've either Tsuki 7 + Elisha 6 or Jorm 7 + Elisha 6."
+  },
+  {
+    "name": "Babylon",
+    "context": "beginner",
+    "stars": "Min \u2192 Ideal",
+    "notes": "Source: See Tier List for full ratingHigh-tier early pick \u2014 build alongside the others on this list."
+  },
+  {
+    "name": "Pandora",
+    "context": "beginner",
+    "stars": "Min 7\u2605 \u2192 Ideal 9\u2605",
+    "notes": "Source: Oracle Shop Event CardHas insane scaling even at low star level (7\u2605), and becomes significantly stronger at 8/9/10\u2605, especially with exclusive runes. Best Single-Target DPS."
+  },
+  {
+    "name": "Leviathan",
+    "context": "beginner",
+    "stars": "Min 7\u2605 \u2192 Ideal 9\u2605",
+    "notes": "Source: Oracle Shop Event CardHigh reflect rate lets her cheese a good amount of PVE. Also serves as a decent Tsuki counter \u2014 somewhat unreliable at 7\u2605, but still effective."
+  },
+  {
+    "name": "S. Aiush",
+    "context": "beginner",
+    "stars": "Min 7\u2605 \u2192 Ideal 9\u2605",
+    "notes": "Source: Oracle ShopPretty good unit due to extra combo attack to all allies (work on Pledge too) and requirement in RO."
+  },
+  {
+    "name": "Behemoth",
+    "context": "beginner",
+    "stars": "Min 7\u2605 \u2192 Ideal 9\u2605",
+    "notes": "Source: Oracle ShopStrong in PVP, decent in PVE once she dies to provide the buffs, slightly cheaper than WuZ early on but WuZ with 2-2 runes replace her eventually. Not really used much in PvE so when spending on her be aware it's purely PvP."
+  },
+  {
+    "name": "Ophelia",
+    "context": "beginner",
+    "stars": "Min 6\u2605 \u2192 Ideal 7\u2605",
+    "notes": "Source: Get her from the Abyss 100 Card first!Pairs well with any HP% inc. hero, with incredible value due to HP-to-ATK conversions. Sanctuary is a nice bonus but not essential. A must-have for any kind of PVE. A high value hero in PVE even till late-game, usable in PVP."
+  },
+  {
+    "name": "Gaia",
+    "context": "beginner",
+    "stars": "Min 6\u2605 \u2192 Ideal 7\u2605",
+    "notes": "Source: Guild ShopWorks amazingly due to Damage Reduction and Ignore Damage Reduction. 7* Is required only for PVP. 6\u2605 \u2013 Provides strong teamwide buffs. 7\u2605 \u2013 Provides a speed advantage, which is big but only in PVP (ignore PVP until you can clear RO)."
+  },
+  {
+    "name": "Wu Zetian",
+    "context": "beginner",
+    "stars": "Min 6\u2605 \u2192 Ideal 7\u2605",
+    "notes": "Source: Merit ShopSimilar to Aphrodite, but usable from 6* in most PVE. However, she greatly benefits from exclusive runes for improved survivability. Usable at 6 in both PVE and PVP, but excels with 2 Epic 2 Legendary Exclusive Runes."
+  },
+  {
+    "name": "Aphrodite",
+    "context": "beginner",
+    "stars": "Min 7\u2605 \u2192 Ideal 8\u2605",
+    "notes": "Source: Merit Shop (after Wu Zetian)At 7*, she unlocks her Phantom Illusion effect, making her viable in both PVP and PVE. Ideally, she benefits most from reaching 8* for Monarch synergy. You can pair her with any team anywhere. The PVP Queen, requires 7* and slots in ANY team. Get her to 8* for Monarch Synergy as well!"
+  },
+  {
+    "name": "Hades",
+    "context": "beginner",
+    "stars": "Min 7\u2605 \u2192 Ideal 8\u2605",
+    "notes": "Source: Guild Shop (after Gaia 6)At 7*, he unlocks his Devour effect, making him viable in both PVP and PVE. Ideally, he benefits from having legendary (or 2-2) runes for prolonged fights. Requires 7* to be usable in PVE and legendary runes for PVP."
+  },
+  {
+    "name": "Dahlia",
+    "context": "beginner",
+    "stars": "Min 6\u2605 \u2192 Ideal 7\u2605",
+    "notes": "Source: Get her from the Hell 100 or any other selector cardsSlowly losing out on her value but still can be found in the clear records 6\u2605 \u2013 Sufficient if relying on RNG. 7\u2605 \u2013 Guarantees 100% copy buffs. 8\u2605 \u2013 Purely for PvP Phantoms"
+  },
+  {
+    "name": "Mulan",
+    "context": "beginner",
+    "stars": "Min 7\u2605 \u2192 Ideal 8\u2605",
+    "notes": "Source: Yggdrasil Shop + Hell 100 Selector (if needed)Strong but out-dated (there's better options) No longer needed due to Power Creep & Burn not mattering much in PvE"
+  },
+  {
+    "name": "Astrid",
+    "context": "beginner",
+    "stars": "Min 6\u2605 \u2192 Ideal 8\u2605",
+    "notes": "Source: Login Selector Abyss Shop RO CardHer unique skill (double ultimate for the hero casting second) remains useful everywhere, most commonly paired with Atropos or Cleopatra for higher ATK boosts. In Niche category because she's no longer worth spending Oracles on."
+  },
+  {
+    "name": "Elmer",
+    "context": "beginner",
+    "stars": "Min 7\u2605 \u2192 Ideal 8\u2605",
+    "notes": "Source: Get him from the Day 7 Selector Card to 6* and with the Goddess Trials card to 7*Staple in RO for surivaval once paired with the Undying Shield Artifact. Easy to get to 7* for basically, free."
+  },
+  {
+    "name": "Elowyn",
+    "context": "beginner",
+    "stars": "Min 6\u2605 \u2192 Ideal 8\u2605",
+    "notes": "Source: Day 14 Selector CardNiche being RO due to multiple actions. Mainly a Lamia bot in PVE although she's great due to Awaken buff."
+  },
+  {
+    "name": "Lamia",
+    "context": "beginner",
+    "stars": "Min 7\u2605 \u2192 Ideal 8\u2605",
+    "notes": "Source: Day 28 Selector Ygg ShopNiche being RO due to multiple actions. Sometimes niche in RO."
+  },
+  {
+    "name": "Sarcophagus",
+    "context": "f2p",
+    "stars": "\u26052 / \u26053 for PvP",
+    "notes": "Best booster for ult casters (Pandora, Arc. Dora, Eudora..) Free"
+  },
+  {
+    "name": "Kusanagi",
+    "context": "f2p",
+    "stars": "\u26052 / \u26056 / \u26058",
+    "notes": "Free"
+  },
+  {
+    "name": "Magatama",
+    "context": "f2p",
+    "stars": "\u26053 / \u26055 / \u26056 / \u26057 / \u26058",
+    "notes": "First priority for F2P players. Free"
+  },
+  {
+    "name": "Soulbinding Lance",
+    "context": "f2p",
+    "stars": "\u26053 (then \u26055\u20137)",
+    "notes": "Upgrade gradually over time, arguably same value as Magatama in the early game due to RO action related boss-types. Free"
+  },
+  {
+    "name": "Cosmic Mirror",
+    "context": "f2p",
+    "stars": "\u26052 +",
+    "notes": "Good both PvE and PvP. $ Paid"
+  },
+  {
+    "name": "Cauldron",
+    "context": "f2p",
+    "stars": "\u26052",
+    "notes": "Early-mid priority for sustain. Free"
+  },
+  {
+    "name": "Forbidden Chest",
+    "context": "f2p",
+    "stars": "\u26053",
+    "notes": "Excellent PvP relic and PvE relic for 2nd team, multicast allows double Holy Shields from the Swords. Available in the lesser tier relic choices. Free"
+  },
+  {
+    "name": "Ocean's Maw",
+    "context": "f2p",
+    "stars": "\u26052 +",
+    "notes": "A needed relic for the relic crusades, okay-ish in PvP. Free"
+  },
+  {
+    "name": "Divine Scepter",
+    "context": "f2p",
+    "stars": "\u26052 up to \u26057",
+    "notes": "One of the best CC & Debuff removals in the game at just 2-stars. More for PvP. $ Paid"
+  },
+  {
+    "name": "Python's Mirror",
+    "context": "f2p",
+    "stars": "\u26055 +",
+    "notes": "A good relic for survival, can be played as Chrono as well. Free"
+  },
+  {
+    "name": "Vanquisher",
+    "context": "f2p",
+    "stars": "\u26058",
+    "notes": "PvP niche pick for counter-pick lobby. Free"
+  },
+  {
+    "name": "Judgment Blades",
+    "context": "f2p",
+    "stars": "\u26053 / \u26059",
+    "notes": "Balanced damage utility relic, needed for the relic crusades. Free"
+  },
+  {
+    "name": "Whip",
+    "context": "f2p",
+    "stars": "\u26051 / \u26052",
+    "notes": "Early pickup for utility. Free"
+  },
+  {
+    "name": "Umbra\u2019s Torch",
+    "context": "f2p",
+    "stars": "\u26053 / \u26054 / \u26058",
+    "notes": "Good PvP relic against no Phoenix & in non-seasonal content. Free"
+  },
+  {
+    "name": "Underworld Key",
+    "context": "f2p",
+    "stars": "\u26053 / \u26059",
+    "notes": "Pure PvP relic, really only shines at 9-stars. Free"
+  },
+  {
+    "name": "Dragonblood Roar",
+    "context": "f2p",
+    "stars": "\u26052",
+    "notes": "PvP niche pick, synergy filler Free"
+  },
+  {
+    "name": "Frostclaw",
+    "context": "f2p",
+    "stars": "\u26053",
+    "notes": "Good relic, recommended up to \u26054. Mostly serves as a synergy bot. Free"
+  },
+  {
+    "name": "Ra\u2019s Barque",
+    "context": "f2p",
+    "stars": "\u26053",
+    "notes": "Lower investment priority but useful to \u26053, decent HP boost to the team, but skippable Free"
+  },
+  {
+    "name": "Lucifer",
+    "context": "endgame",
+    "stars": "9 -> Move to other Fate",
+    "notes": "Fate Summon EventHelps in everything; PVP + PVE, can be slot into any team and makes it significantly better"
+  },
+  {
+    "name": "Hela",
+    "context": "endgame",
+    "stars": "9 -> Move to other Fate",
+    "notes": "Fate Summon EventHelps in everything; PVP + PVE, can be slot into any team and makes it significantly better"
+  },
+  {
+    "name": "Victoria",
+    "context": "endgame",
+    "stars": "8 -> Move back to Lucifer",
+    "notes": "Fate Summon EventHelps in everything; PVP + PVE, can be slot into any team and makes it significantly better"
+  },
+  {
+    "name": "Babylon",
+    "context": "endgame",
+    "stars": "12 > 10 > 9",
+    "notes": "Oracle ShopMust have for both PVP & PVE [RO] - Bunch of actions and DMG boost"
+  },
+  {
+    "name": "Arcane Dorabella",
+    "context": "endgame",
+    "stars": "10 > 9",
+    "notes": "Oracle ShopTop tier both PVP & PVE - A must have hero for everything 10-stars only for PVP, for everything else 9-stars is enough"
+  },
+  {
+    "name": "Asmodeus",
+    "context": "endgame",
+    "stars": "12 > 10 > 9 > 8",
+    "notes": "Oath RecallA better Gaia starting at 8-stars, and a far better Gaia at 10-stars and above, especially with exclusive runes."
+  },
+  {
+    "name": "Primordial Arkdina",
+    "context": "endgame",
+    "stars": "12 > 10 > 9 > 8",
+    "notes": "Oracle ShopTop PVP hero - a must have for both WA & Foggy competition, key part of many teams for survival"
+  },
+  {
+    "name": "Venus",
+    "context": "endgame",
+    "stars": "9 > 8",
+    "notes": "Oracle ShopMakes Ethereals deadly in PVP - close to unbeatable, her Oath Force isn't all that \"justified\" as it is for the others"
+  },
+  {
+    "name": "Eve",
+    "context": "endgame",
+    "stars": "9 > 8",
+    "notes": "Oracle ShopThe strongest Mystifier hero in the game right now, if you want your Mystifiers to have any odds of winning, you'll want her."
+  },
+  {
+    "name": "Ascended Bastett",
+    "context": "endgame",
+    "stars": "12 > 10 > 9 > 8",
+    "notes": "Oracle ShopAfter the recent hotfix on her Oath force, she's quite OP in Mystifiers."
+  },
+  {
+    "name": "Hera",
+    "context": "endgame",
+    "stars": "12 > 10 > 9 > 8",
+    "notes": "Oracle ShopTop PVP hero - a must have for both WA & Foggy competition, key part in Avenger - Phantoms and only really usable there."
+  },
+  {
+    "name": "Tiamat",
+    "context": "endgame",
+    "stars": "12 > 10 > 9 > 8",
+    "notes": "Selectors Oracle ShopOften mandatory hero for the RO boss stages, other than that she's a key part of Mystifier's team in the PVP"
+  },
+  {
+    "name": "Sourceborn Marina",
+    "context": "endgame",
+    "stars": "12 > 10 > 9 > 8",
+    "notes": "Oracle ShopUnique Oath Force; countering PI reliably and bringing +2 Glorians is insane value - only for PVP players. She doesn't bring a lot of value, if any, in PVE."
+  },
+  {
+    "name": "Susanoo",
+    "context": "endgame",
+    "stars": "12 > 10 > 9",
+    "notes": "Oracle ShopAfter the bug-fix on Oath force, she's the 2nd best Doom hero"
+  },
+  {
+    "name": "Loki",
+    "context": "endgame",
+    "stars": "9.0",
+    "notes": "Oracle ShopA perfect balance between PVP and PVE; filler hero that slots majority of the teams."
+  },
+  {
+    "name": "Behemoth",
+    "context": "endgame",
+    "stars": "12 > 10 > 8",
+    "notes": "Selectors Oracle ShopStrong Oath Force - Strong hero."
+  },
+  {
+    "name": "Sovereign Aiushtha",
+    "context": "endgame",
+    "stars": "9.0",
+    "notes": "Oracle ShopOath Force is barely felt in her case after the loss of seasonal stats, only worth getting up to 9-stars for the +2 Dooms."
+  },
+  {
+    "name": "Everhunt Diana",
+    "context": "endgame",
+    "stars": "12 > 10 > 8",
+    "notes": "Oracle ShopSolid in PVP and high-end PVE [Palace/LC/RO] - other than that, she's easily replaced by Ophelia in PVE, so this hero is mostly for low-spenders, for F2P's only ok to invest if already own her at 6-stars."
+  },
+  {
+    "name": "Jormungand",
+    "context": "endgame",
+    "stars": "12 > 10",
+    "notes": "Selectors Oracle ShopOath Force is okay-ish hence why the 'Middle' tier - only worth taking if you're done with the majority of the heroes at above"
+  },
+  {
+    "name": "Leviathan",
+    "context": "endgame",
+    "stars": "9.0",
+    "notes": "Selectors Oracle ShopTerrible Oath force; peaks at 9-stars due to her reflect skill, should stay at that until she's more viable in shops & selectors."
+  },
+  {
+    "name": "Amaterasu",
+    "context": "endgame",
+    "stars": "10 > 9 > 8",
+    "notes": "Selectors Oracle ShopWorth investing if Venus is acquired, but not a \"must-own\""
+  },
+  {
+    "name": "Isis",
+    "context": "endgame",
+    "stars": "12 > 10 > 8",
+    "notes": "Selectors Oracle ShopStrong Oath force, strong hero - but a bit old, hard to justify spending Oracles on her when there's better heroes in the shop to work towards."
+  },
+  {
+    "name": "Izanami",
+    "context": "endgame",
+    "stars": "12 > 10 > 9 > 8",
+    "notes": "Oath RecallIs just a slighly \"worse\" Elisha."
+  },
+  {
+    "name": "Ying Zheng",
+    "context": "endgame",
+    "stars": "12 > 10 > 8",
+    "notes": "4th Oath RecallOnly worth investing once you enter the PVP competitive zone, completely useless in PVE and only serves as an Avenger filler hero that is often crucial for the battle win/loss"
+  },
+  {
+    "name": "Odin",
+    "context": "endgame",
+    "stars": "10.0",
+    "notes": "Selectors Oracle ShopOnly worth getting up to 10-stars for PVP; otherwise keep her at 9-stars."
+  },
+  {
+    "name": "Tsukuyomi",
+    "context": "endgame",
+    "stars": "12 > 10 > 9 > 7",
+    "notes": "Selectors Oracle ShopGood Oath Force but the difference between 7 to 12-stars is really small, not justified the investment until she becomes \"easier\" to get."
+  },
+  {
+    "name": "Death Knight",
+    "context": "endgame",
+    "stars": "9.0",
+    "notes": "Oracle ShopOnly really good with E. Diana & Pandora in PVP/PVE, not really a mandatory hero for anything, skippable, but good to have \"just in case\" at 9-stars for the future."
+  },
+  {
+    "name": "Eudora",
+    "context": "endgame",
+    "stars": "8.0",
+    "notes": "4th Oath RecallOutdated & replaced by Arc. Dorabella; still a good hero for 2nd Ethereals, unfortunately requires Legendary Exclusive Runes to be viable & skin for PVP."
+  },
+  {
+    "name": "Pandora",
+    "context": "endgame",
+    "stars": "9.0",
+    "notes": "Selectors Oracle ShopHer Oath force doesn't justify the investment; long-term, you'll get her up to 12-stars with the free selectors from RO/events"
+  },
+  {
+    "name": "Elisha",
+    "context": "endgame",
+    "stars": "8.0",
+    "notes": "Selectors Oracle ShopOath Force is bad - but okay now due to Venus, only justifiable going above 8-stars to 10-stars in a case with Venus."
+  },
+  {
+    "name": "Gaia",
+    "context": "endgame",
+    "stars": "8.0",
+    "notes": "Selectors Oracle ShopWork on her with RO selectors and/or Guild shop, 12-star's is ok."
+  },
+  {
+    "name": "Cleopatra",
+    "context": "endgame",
+    "stars": "9 > 8",
+    "notes": "4th Oath RecallOutdated, only used in PVP as a filler and Tombs or PVE for more than 4-team content."
+  },
+  {
+    "name": "Bahamut",
+    "context": "endgame",
+    "stars": "9.0",
+    "notes": "Selectors Oracle ShopSolid in Protectors for providing CC + 3 Glorians [if EX'd] but not a good Oath Force"
+  },
+  {
+    "name": "Lilith",
+    "context": "endgame",
+    "stars": "9.0",
+    "notes": "Selectors Oracle ShopOnly used in the Ethereals as a filler - not mandatory, hard to fit in other teams, also has terrible Oath Force"
+  },
+  {
+    "name": "Hecate",
+    "context": "endgame",
+    "stars": "10.0",
+    "notes": "Selectors Oracle ShopHard to fit in any Avengers due to poor rune synergy, good hero done wrong, not worth summoning on"
+  },
+  {
+    "name": "RA",
+    "context": "endgame",
+    "stars": "9.0",
+    "notes": "Selectors Oracle ShopIt's only usability is RO but even then is not a must, skip - on top of that her Oath Force is bad"
+  },
+  {
+    "name": "Fenrir",
+    "context": "endgame",
+    "stars": "12 > 10 > 8",
+    "notes": "Selectors Oracle ShopOnly usable on whale accounts and even then there's better options, skip unless you wanna be funny"
+  },
+  {
+    "name": "Thunderbelt",
+    "context": "gear",
+    "stars": "\u26053+ (can stop there if don't care for PvP)",
+    "notes": "Improves significantly with more investment beyond \u26053. At just \u26053 clears entire Celestial Trials and decent chunk of other PvE content. Needs high-stars to justify its PvP usage. $ Paid"
+  },
+  {
+    "name": "Banner",
+    "context": "gear",
+    "stars": "\u26053 / \u26055 / \u26057 / \u26059",
+    "notes": "Banner \u26055 is the only relic that is currently locked behind money that is top tier, absolute priority when spending money, the rest can be gotten for free with the time. $ Paid"
+  },
+  {
+    "name": "Planar Gate",
+    "context": "gear",
+    "stars": "\u26052 +",
+    "notes": "Not really a \"must\" anywhere yet, but might become relevant, as of right now, nice to have. $ Paid"
+  },
+  {
+    "name": "Kusanagi",
+    "context": "gear",
+    "stars": "\u26052 / \u26056 / \u26058",
+    "notes": "Strong, cheap upgrade and top priority for paid relics. Only high spenders/whales should go beyond \u26052. Free"
+  },
+  {
+    "name": "Magatama",
+    "context": "gear",
+    "stars": "\u26053 / \u26055 / \u26056 / \u26057 / \u26058 (PvP)",
+    "notes": "Now that it\u2019s available in F2P chests, Kusanagi/Banner takes higher paid priority. Still worth spending on for whales due to strong scaling all the way to \u26058. Free"
+  },
+  {
+    "name": "Pharaoh\u2019s Sarcophagus",
+    "context": "gear",
+    "stars": "\u26052 / \u26053 / \u26054",
+    "notes": "Strong relic, scales well with spending, and pairs well with Pandora/Eudora. Free"
+  },
+  {
+    "name": "Gleipnir",
+    "context": "gear",
+    "stars": "\u26055 / \u26057",
+    "notes": "Recommended for higher-investment players. Enables R1 ultimate setups (cheese strategy). Free"
+  },
+  {
+    "name": "Soulbinding Lance",
+    "context": "gear",
+    "stars": "\u26053 / \u26055 / \u26057 / \u26059",
+    "notes": "Lower priority; can be cheaply upgraded via Advanced Relic Decree II or for free through rebate chests. Free"
+  },
+  {
+    "name": "Call of the Origin Sea",
+    "context": "gear",
+    "stars": "\u26052 / \u26056 / \u26058",
+    "notes": "Requires the Divine Scepter for its full potential. $ Paid"
+  },
+  {
+    "name": "Nightstalker",
+    "context": "gear",
+    "stars": "Don't get it",
+    "notes": "Absolutely does nothing without Lucifer. $ Paid"
+  },
+  {
+    "name": "Forbidden Chest",
+    "context": "gear",
+    "stars": "\u26053 / \u26056 / \u26059",
+    "notes": "One of the best PvP relics, too cheesy and requires 9-stars. Free"
+  },
+  {
+    "name": "Python's Mirror",
+    "context": "gear",
+    "stars": "\u26055 +",
+    "notes": "A good relic for survival, can be played as Chrono as well. Free"
+  },
+  {
+    "name": "Knight\u2019s Edge",
+    "context": "gear",
+    "stars": "\u26051",
+    "notes": "Should already be obtained via beginner missions. Free"
+  },
+  {
+    "name": "Plague Bow",
+    "context": "gear",
+    "stars": "\u26053",
+    "notes": "Useful for debuff-focused comps and one of the better Holy Shield providers. Free"
+  },
+  {
+    "name": "Hand of Tyr",
+    "context": "gear",
+    "stars": "\u26051 / \u26053",
+    "notes": "Good long-term value, usable PVE but not as much as before. Free"
+  },
+  {
+    "name": "Famine Scales",
+    "context": "gear",
+    "stars": "\u26051 / \u26052 / \u26055",
+    "notes": "Provides decent debuff removal as well as heal, used in Doom teams. Free"
+  },
+  {
+    "name": "Svalin\u2019s Shield",
+    "context": "gear",
+    "stars": "\u26053",
+    "notes": "Solid defensive option. Free"
+  },
+  {
+    "name": "Death Scythe",
+    "context": "gear",
+    "stars": "\u26053",
+    "notes": "Strong offensive relic. Free"
+  },
+  {
+    "name": "Laevateinn",
+    "context": "gear",
+    "stars": "\u26059",
+    "notes": "Good early fight silence. Free"
+  }
+]
