@@ -4,7 +4,7 @@ import discord
 
 import config
 from mentor.retriever import Retriever
-from mentor.gemini_client import GeminiClient
+from mentor.ai_client import pick_provider
 from mentor.persona import build_prompt
 from mentor.formatter import mentor_embed, help_embed, about_embed
 
@@ -26,8 +26,11 @@ def main() -> None:
     retriever = Retriever(config.KNOWLEDGE_DIR / "corpus.json")
     log.info("Corpus loaded: %d chunks.", len(retriever.corpus))
 
-    gemini = GeminiClient(config.GEMINI_API_KEY, config.GEMINI_MODEL)
-    log.info("Gemini client ready (model=%s).", config.GEMINI_MODEL)
+    import os
+    ai, provider_name = pick_provider(os.environ.get, config.AI_PROVIDER)
+    if config.AI_MODEL:
+        ai.model = config.AI_MODEL
+    log.info("AI client ready — provider=%s, model=%s.", provider_name, ai.model)
 
     intents = discord.Intents.default()
     intents.message_content = True
@@ -81,7 +84,7 @@ def main() -> None:
                 return
 
             prompt = build_prompt(question, passages)
-            answer = await gemini.generate(prompt)
+            answer = await ai.generate(prompt)
             sources = [p["source"] for p in passages]
 
         await message.reply(embed=mentor_embed(question, answer, sources), mention_author=False)
