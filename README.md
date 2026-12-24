@@ -1,5 +1,10 @@
 # Lucifin Lancelot — Omniheroes Mentor Bot
 
+**Project page:** https://javidjs07.github.io/Omni/
+
+**Keywords:** discord bot, python, gemini api, rag, retrieval augmented generation, chatbot, game bot, omniheroes
+
+
 **Guardian of the Codex — a Discord mentor bot for Omniheroes with 15 years of hard-earned wisdom.**
 
 One command. Ask anything. Get a real mentor answer.
